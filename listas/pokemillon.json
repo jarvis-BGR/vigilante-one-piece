@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-11-30 12:56 UTC",
+  "actualizado": "2026-12-01 05:31 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -427,8 +427,8 @@
       "nombre": "One Piece Sobre OP13 Carrying On His Will",
       "tipo": "Sobre",
       "idioma": "Japonés",
-      "estado": "AGOTADO",
-      "precio": "7.29",
+      "estado": "DISPONIBLE",
+      "precio": "7.99",
       "url": "https://pokemillon.com/products/one-piece-sobre-op13",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-13_Sobre_Japones_Pokemillon.png?v=1787964357"
     },
@@ -1381,6 +1381,16 @@
       "precio": "14.90",
       "url": "https://pokemillon.com/products/one-piece-double-pack-set-dp-04-ingles-2024",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20240620_155206_X.jpg?v=1747278302"
+    },
+    "one-piece|?": {
+      "handle": "one-piece",
+      "nombre": "One Piece | Caja 50 Sobres One Piece: The Great age of Pirates",
+      "tipo": "Caja",
+      "idioma": "?",
+      "estado": "AGOTADO",
+      "precio": "43.99",
+      "url": "https://pokemillon.com/products/one-piece",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-12-01005839.png?v=1796083236"
     },
     "one-piece-caja-12-sobres-peb-01|Inglés": {
       "handle": "one-piece-caja-12-sobres-peb-01",
