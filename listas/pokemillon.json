@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-01 05:31 UTC",
+  "actualizado": "2026-12-02 01:15 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -337,7 +337,7 @@
       "nombre": "One Piece Sobre Welcome Pack Vol. 1",
       "tipo": "Sobre",
       "idioma": "Inglés",
-      "estado": "DISPONIBLE",
+      "estado": "AGOTADO",
       "precio": "2.90",
       "url": "https://pokemillon.com/products/one-piece-sobre-welcome-pack-vol1",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/804766.png?v=1782469968"
@@ -442,26 +442,6 @@
       "url": "https://pokemillon.com/products/one-piece-double-pack-set-vol-5-ingles-2023",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2024-09-01_185919.png?v=1754154896"
     },
-    "event-pack-vol-4|Japonés": {
-      "handle": "event-pack-vol-4",
-      "nombre": "One Piece Sobre Event Pack Vol. 4",
-      "tipo": "Sobre",
-      "idioma": "Japonés",
-      "estado": "AGOTADO",
-      "precio": "0.90",
-      "url": "https://pokemillon.com/products/event-pack-vol-4",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/773436.png?v=1779284010"
-    },
-    "event-pack-vol-4|Inglés": {
-      "handle": "event-pack-vol-4",
-      "nombre": "One Piece Sobre Event Pack Vol. 4",
-      "tipo": "Sobre",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "5.99",
-      "url": "https://pokemillon.com/products/event-pack-vol-4",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/773436.png?v=1779284010"
-    },
     "one-piece-op18|Inglés": {
       "handle": "one-piece-op18",
       "nombre": "One Piece | Caja 24 Sobres OP18 The Dominance of God",
@@ -481,6 +461,26 @@
       "precio": "89.90",
       "url": "https://pokemillon.com/products/one-piece-op18",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1794576433"
+    },
+    "event-pack-vol-4|Japonés": {
+      "handle": "event-pack-vol-4",
+      "nombre": "One Piece Sobre Event Pack Vol. 4",
+      "tipo": "Sobre",
+      "idioma": "Japonés",
+      "estado": "AGOTADO",
+      "precio": "0.90",
+      "url": "https://pokemillon.com/products/event-pack-vol-4",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/773436.png?v=1779284010"
+    },
+    "event-pack-vol-4|Inglés": {
+      "handle": "event-pack-vol-4",
+      "nombre": "One Piece Sobre Event Pack Vol. 4",
+      "tipo": "Sobre",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "5.99",
+      "url": "https://pokemillon.com/products/event-pack-vol-4",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/773436.png?v=1779284010"
     },
     "one-piece-sobre-op16|Inglés": {
       "handle": "one-piece-sobre-op16",
@@ -688,7 +688,7 @@
       "tipo": "Sobre",
       "idioma": "Inglés",
       "estado": "AGOTADO",
-      "precio": "12.00",
+      "precio": "11.99",
       "url": "https://pokemillon.com/products/one-piece-sobres-eb05-heroines-edition-vol-2",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-10-28_002757.png?v=1793233162"
     },
@@ -1388,9 +1388,9 @@
       "tipo": "Caja",
       "idioma": "?",
       "estado": "AGOTADO",
-      "precio": "43.99",
+      "precio": "39.99",
       "url": "https://pokemillon.com/products/one-piece",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-12-01005839.png?v=1796083236"
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-12-01005839.png?v=1796128688"
     },
     "one-piece-caja-12-sobres-peb-01|Inglés": {
       "handle": "one-piece-caja-12-sobres-peb-01",

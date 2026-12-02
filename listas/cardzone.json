@@ -1,7 +1,17 @@
 {
   "tienda": "CardZone",
-  "actualizado": "2026-12-01 05:31 UTC",
+  "actualizado": "2026-12-02 01:15 UTC",
   "items": {
+    "caja-one-piece-dominance-of-god-op18-japones|Japonés": {
+      "handle": "caja-one-piece-dominance-of-god-op18-japones",
+      "nombre": "Caja One Piece Dominance of God OP18 - Japones",
+      "tipo": "Caja",
+      "idioma": "Japonés",
+      "estado": "DISPONIBLE",
+      "precio": "89.95",
+      "url": "https://cardzone.es/products/caja-one-piece-dominance-of-god-op18-japones",
+      "img": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/caja-sobres-one-piece-op18-dominance-of-god-op-18-cartas-coleccionables-tcg-cardzone-japones.png?v=1796116413"
+    },
     "caja-one-piece-heroines-vol-2-eb05-japones|Japonés": {
       "handle": "caja-one-piece-heroines-vol-2-eb05-japones",
       "nombre": "Caja One Piece Heroines Vol.2 EB05 - Japones",
