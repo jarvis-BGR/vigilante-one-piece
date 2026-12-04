@@ -1,6 +1,6 @@
 {
   "tienda": "Saruman Games",
-  "actualizado": "2026-12-03 01:37 UTC",
+  "actualizado": "2026-12-04 03:54 UTC",
   "items": {
     "one-piece-tcg-sobre-op15-adventure-on-kamis-island|?": {
       "handle": "one-piece-tcg-sobre-op15-adventure-on-kamis-island",
@@ -51,16 +51,6 @@
       "precio": "5.50",
       "url": "https://sarumangames.es/products/one-piece-tcg-sobre-op13",
       "img": "https://cdn.shopify.com/s/files/1/0875/9682/6943/files/13_f499397c-5a7a-4108-bfff-eae0a9e536a4.jpg?v=1762019659"
-    },
-    "one-piece-tcg-premium2-prb-02-sobre|?": {
-      "handle": "one-piece-tcg-premium2-prb-02-sobre",
-      "nombre": "One Piece Tcg Premium2 – PRB-02 sobre",
-      "tipo": "Sobre",
-      "idioma": "?",
-      "estado": "AGOTADO",
-      "precio": "6.50",
-      "url": "https://sarumangames.es/products/one-piece-tcg-premium2-prb-02-sobre",
-      "img": "https://cdn.shopify.com/s/files/1/0875/9682/6943/files/one-piece-card-game-the-best-2-booster-pack.png?v=1786993640"
     },
     "one-piece-tcg-premium-booster-box-02-prb-02|?": {
       "handle": "one-piece-tcg-premium-booster-box-02-prb-02",
@@ -321,6 +311,16 @@
       "precio": "7.00",
       "url": "https://sarumangames.es/products/one-piece-tcg-sobre-eb03-japones",
       "img": "https://cdn.shopify.com/s/files/1/0875/9682/6943/files/One-Piece-EB03-Heroines-Edition-Japanese-Booster-Pack.webp?v=1771515215"
+    },
+    "one-piece-tcg-premium2-prb-02-sobre|?": {
+      "handle": "one-piece-tcg-premium2-prb-02-sobre",
+      "nombre": "One Piece Tcg Premium2 – PRB-02 sobre",
+      "tipo": "Sobre",
+      "idioma": "?",
+      "estado": "AGOTADO",
+      "precio": "6.50",
+      "url": "https://sarumangames.es/products/one-piece-tcg-premium2-prb-02-sobre",
+      "img": "https://cdn.shopify.com/s/files/1/0875/9682/6943/files/one-piece-card-game-the-best-2-booster-pack.png?v=1786993640"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-03 01:37 UTC",
+  "actualizado": "2026-12-04 03:54 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -28,7 +28,7 @@
       "tipo": "Caja",
       "idioma": "Inglés",
       "estado": "DISPONIBLE",
-      "precio": "329.00",
+      "precio": "279.90",
       "url": "https://pokemillon.com/products/op-15-caja",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-15__Mejor_Carta_Pokemillon.png?v=1773156371"
     },
@@ -128,7 +128,7 @@
       "tipo": "Caja",
       "idioma": "Inglés",
       "estado": "DISPONIBLE",
-      "precio": "299.99",
+      "precio": "229.99",
       "url": "https://pokemillon.com/products/caja-op-14-the-azure-sea-seven",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-14_Mejor_Carta_Pokemillon.png?v=1771337446"
     },
@@ -148,7 +148,7 @@
       "tipo": "Caja",
       "idioma": "Inglés",
       "estado": "DISPONIBLE",
-      "precio": "249.90",
+      "precio": "199.90",
       "url": "https://pokemillon.com/products/op-16-the-time-of-the-battle",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/op16-booster-box.png?v=1781758200"
     },
@@ -208,7 +208,7 @@
       "tipo": "Caja",
       "idioma": "Inglés",
       "estado": "DISPONIBLE",
-      "precio": "299.00",
+      "precio": "219.00",
       "url": "https://pokemillon.com/products/caja-op17",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/rn-image_picker_lib_temp_bfeb4abb-ae08-43be-ac20-7c39c658b750.jpg?v=1787158517"
     },
@@ -387,7 +387,7 @@
       "nombre": "One Piece Sobre OP13 Carrying On His Will",
       "tipo": "Sobre",
       "idioma": "Japonés",
-      "estado": "DISPONIBLE",
+      "estado": "AGOTADO",
       "precio": "7.99",
       "url": "https://pokemillon.com/products/one-piece-sobre-op13",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-13_Sobre_Japones_Pokemillon.png?v=1787964357"
@@ -448,7 +448,7 @@
       "tipo": "Caja",
       "idioma": "Inglés",
       "estado": "DISPONIBLE",
-      "precio": "199.90",
+      "precio": "159.90",
       "url": "https://pokemillon.com/products/one-piece-op18",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1794576433"
     },
@@ -481,6 +481,16 @@
       "precio": "5.99",
       "url": "https://pokemillon.com/products/event-pack-vol-4",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/773436.png?v=1779284010"
+    },
+    "one-piece-double-pack-dp-13-op18-the-dominance-of-god|Inglés": {
+      "handle": "one-piece-double-pack-dp-13-op18-the-dominance-of-god",
+      "nombre": "One Piece | Double Pack [DP13] OP18 The Dominance of God",
+      "tipo": "Double Pack",
+      "idioma": "Inglés",
+      "estado": "DISPONIBLE",
+      "precio": "32.90",
+      "url": "https://pokemillon.com/products/one-piece-double-pack-dp-13-op18-the-dominance-of-god",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-25174350.png?v=1793233144"
     },
     "one-piece-sobre-op16|Inglés": {
       "handle": "one-piece-sobre-op16",
@@ -532,22 +542,12 @@
       "url": "https://pokemillon.com/products/one-piece-op14-the-azure-seas-seven-dash-pack",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/867188.png?v=1779283831"
     },
-    "one-piece-double-pack-dp-13-op18-the-dominance-of-god|Inglés": {
-      "handle": "one-piece-double-pack-dp-13-op18-the-dominance-of-god",
-      "nombre": "One Piece | Double Pack [DP13] OP18 The Dominance of God",
-      "tipo": "Double Pack",
-      "idioma": "Inglés",
-      "estado": "DISPONIBLE",
-      "precio": "32.90",
-      "url": "https://pokemillon.com/products/one-piece-double-pack-dp-13-op18-the-dominance-of-god",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-25174350.png?v=1793233144"
-    },
     "one-piece-eb-05|Inglés": {
       "handle": "one-piece-eb-05",
       "nombre": "One Piece | Caja 24 Sobres EB05 Heroines Edition Vol 2",
       "tipo": "Caja",
       "idioma": "Inglés",
-      "estado": "AGOTADO",
+      "estado": "DISPONIBLE",
       "precio": "289.00",
       "url": "https://pokemillon.com/products/one-piece-eb-05",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/EB05.png?v=1796247436"
