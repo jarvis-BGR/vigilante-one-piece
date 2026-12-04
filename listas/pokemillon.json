@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-04 03:54 UTC",
+  "actualizado": "2026-12-04 14:20 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -432,16 +432,6 @@
       "url": "https://pokemillon.com/products/one-piece-caja-24-sobres-paramount-war-op-02",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/products/One-Piece-OP-02-Paramount-War-Jokers-Lair.webp?v=1753228556"
     },
-    "one-piece-double-pack-set-vol-5-ingles-2023|Inglés": {
-      "handle": "one-piece-double-pack-set-vol-5-ingles-2023",
-      "nombre": "One Piece | Double Pack Set DP-05 OP-08 Two Legends Inglés 2024",
-      "tipo": "Double Pack",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "11.90",
-      "url": "https://pokemillon.com/products/one-piece-double-pack-set-vol-5-ingles-2023",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2024-09-01_185919.png?v=1754154896"
-    },
     "one-piece-op18|Inglés": {
       "handle": "one-piece-op18",
       "nombre": "One Piece | Caja 24 Sobres OP18 The Dominance of God",
@@ -461,6 +451,36 @@
       "precio": "89.90",
       "url": "https://pokemillon.com/products/one-piece-op18",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1794576433"
+    },
+    "one-piece-double-pack-set-vol-5-ingles-2023|Inglés": {
+      "handle": "one-piece-double-pack-set-vol-5-ingles-2023",
+      "nombre": "One Piece | Double Pack Set DP-05 OP-08 Two Legends Inglés 2024",
+      "tipo": "Double Pack",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "11.90",
+      "url": "https://pokemillon.com/products/one-piece-double-pack-set-vol-5-ingles-2023",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2024-09-01_185919.png?v=1754154896"
+    },
+    "one-piece-sobre-op16|Inglés": {
+      "handle": "one-piece-sobre-op16",
+      "nombre": "One Piece | Sobre OP16 The Time of the Battle",
+      "tipo": "Sobre",
+      "idioma": "Inglés",
+      "estado": "DISPONIBLE",
+      "precio": "10.90",
+      "url": "https://pokemillon.com/products/one-piece-sobre-op16",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/one-piece-card-game-booster-pack-the-moment-of-decisive-battle-o-922951.4.webp?v=1779925435"
+    },
+    "one-piece-sobre-op16|Japonés": {
+      "handle": "one-piece-sobre-op16",
+      "nombre": "One Piece | Sobre OP16 The Time of the Battle",
+      "tipo": "Sobre",
+      "idioma": "Japonés",
+      "estado": "AGOTADO",
+      "precio": "6.99",
+      "url": "https://pokemillon.com/products/one-piece-sobre-op16",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/one-piece-card-game-booster-pack-the-moment-of-decisive-battle-o-922951.4.webp?v=1779925435"
     },
     "event-pack-vol-4|Japonés": {
       "handle": "event-pack-vol-4",
@@ -491,26 +511,6 @@
       "precio": "32.90",
       "url": "https://pokemillon.com/products/one-piece-double-pack-dp-13-op18-the-dominance-of-god",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-25174350.png?v=1793233144"
-    },
-    "one-piece-sobre-op16|Inglés": {
-      "handle": "one-piece-sobre-op16",
-      "nombre": "One Piece | Sobre OP16 The Time of the Battle",
-      "tipo": "Sobre",
-      "idioma": "Inglés",
-      "estado": "DISPONIBLE",
-      "precio": "10.90",
-      "url": "https://pokemillon.com/products/one-piece-sobre-op16",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/one-piece-card-game-booster-pack-the-moment-of-decisive-battle-o-922951.4.webp?v=1779925435"
-    },
-    "one-piece-sobre-op16|Japonés": {
-      "handle": "one-piece-sobre-op16",
-      "nombre": "One Piece | Sobre OP16 The Time of the Battle",
-      "tipo": "Sobre",
-      "idioma": "Japonés",
-      "estado": "AGOTADO",
-      "precio": "6.99",
-      "url": "https://pokemillon.com/products/one-piece-sobre-op16",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/one-piece-card-game-booster-pack-the-moment-of-decisive-battle-o-922951.4.webp?v=1779925435"
     },
     "one-piece-dp-09-the-azure-seas-seven-op-14|Inglés": {
       "handle": "one-piece-dp-09-the-azure-seas-seven-op-14",
@@ -562,26 +562,6 @@
       "url": "https://pokemillon.com/products/one-piece-eb-05",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/EB05.png?v=1796247436"
     },
-    "caja-24-sobres-pilars-of-strength|Inglés": {
-      "handle": "caja-24-sobres-pilars-of-strength",
-      "nombre": "One Piece Caja 24 Sobres OP03 Pillars of Strength",
-      "tipo": "Caja",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "399.90",
-      "url": "https://pokemillon.com/products/caja-24-sobres-pilars-of-strength",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-3-Pillars-of-Strenght-pokemillon.png?v=1753228917"
-    },
-    "caja-24-sobres-pilars-of-strength|Japonés": {
-      "handle": "caja-24-sobres-pilars-of-strength",
-      "nombre": "One Piece Caja 24 Sobres OP03 Pillars of Strength",
-      "tipo": "Caja",
-      "idioma": "Japonés",
-      "estado": "AGOTADO",
-      "precio": "79.90",
-      "url": "https://pokemillon.com/products/caja-24-sobres-pilars-of-strength",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-3-Pillars-of-Strenght-pokemillon.png?v=1753228917"
-    },
     "one-piece-sobre-eb03|Inglés": {
       "handle": "one-piece-sobre-eb03",
       "nombre": "One Piece Sobre EB03 Memorial Collection - Heroines Edition",
@@ -601,6 +581,26 @@
       "precio": "6.90",
       "url": "https://pokemillon.com/products/one-piece-sobre-eb03",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/IMG_6440.webp?v=1771254587"
+    },
+    "caja-24-sobres-pilars-of-strength|Inglés": {
+      "handle": "caja-24-sobres-pilars-of-strength",
+      "nombre": "One Piece Caja 24 Sobres OP03 Pillars of Strength",
+      "tipo": "Caja",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "399.90",
+      "url": "https://pokemillon.com/products/caja-24-sobres-pilars-of-strength",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-3-Pillars-of-Strenght-pokemillon.png?v=1753228917"
+    },
+    "caja-24-sobres-pilars-of-strength|Japonés": {
+      "handle": "caja-24-sobres-pilars-of-strength",
+      "nombre": "One Piece Caja 24 Sobres OP03 Pillars of Strength",
+      "tipo": "Caja",
+      "idioma": "Japonés",
+      "estado": "AGOTADO",
+      "precio": "79.90",
+      "url": "https://pokemillon.com/products/caja-24-sobres-pilars-of-strength",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-3-Pillars-of-Strenght-pokemillon.png?v=1753228917"
     },
     "one-piece-dp-08-legacy-of-the-master-op-12|Inglés": {
       "handle": "one-piece-dp-08-legacy-of-the-master-op-12",
