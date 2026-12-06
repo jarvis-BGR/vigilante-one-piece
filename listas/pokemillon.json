@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-06 05:53 UTC",
+  "actualizado": "2026-12-06 15:15 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -392,6 +392,26 @@
       "url": "https://pokemillon.com/products/one-piece-sobre-op13",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-13_Sobre_Japones_Pokemillon.png?v=1787964357"
     },
+    "one-piece-op18|Inglés": {
+      "handle": "one-piece-op18",
+      "nombre": "One Piece | Caja 24 Sobres OP18 The Dominance of God",
+      "tipo": "Caja",
+      "idioma": "Inglés",
+      "estado": "DISPONIBLE",
+      "precio": "159.90",
+      "url": "https://pokemillon.com/products/one-piece-op18",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1794576433"
+    },
+    "one-piece-op18|Japonés": {
+      "handle": "one-piece-op18",
+      "nombre": "One Piece | Caja 24 Sobres OP18 The Dominance of God",
+      "tipo": "Caja",
+      "idioma": "Japonés",
+      "estado": "DISPONIBLE",
+      "precio": "89.90",
+      "url": "https://pokemillon.com/products/one-piece-op18",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1794576433"
+    },
     "one-piece-caja-24-sobres-kingdoms-of-intrigue|Inglés": {
       "handle": "one-piece-caja-24-sobres-kingdoms-of-intrigue",
       "nombre": "One Piece | Caja 24 Sobres OP-04 Kingdoms Of Intrigue",
@@ -431,26 +451,6 @@
       "precio": "129.90",
       "url": "https://pokemillon.com/products/one-piece-caja-24-sobres-paramount-war-op-02",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/products/One-Piece-OP-02-Paramount-War-Jokers-Lair.webp?v=1753228556"
-    },
-    "one-piece-op18|Inglés": {
-      "handle": "one-piece-op18",
-      "nombre": "One Piece | Caja 24 Sobres OP18 The Dominance of God",
-      "tipo": "Caja",
-      "idioma": "Inglés",
-      "estado": "DISPONIBLE",
-      "precio": "159.90",
-      "url": "https://pokemillon.com/products/one-piece-op18",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1794576433"
-    },
-    "one-piece-op18|Japonés": {
-      "handle": "one-piece-op18",
-      "nombre": "One Piece | Caja 24 Sobres OP18 The Dominance of God",
-      "tipo": "Caja",
-      "idioma": "Japonés",
-      "estado": "DISPONIBLE",
-      "precio": "89.90",
-      "url": "https://pokemillon.com/products/one-piece-op18",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1794576433"
     },
     "one-piece-double-pack-set-vol-5-ingles-2023|Inglés": {
       "handle": "one-piece-double-pack-set-vol-5-ingles-2023",
