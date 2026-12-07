@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-07 06:32 UTC",
+  "actualizado": "2026-12-07 22:29 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -822,26 +822,6 @@
       "url": "https://pokemillon.com/products/one-piece-sobre-op18-the-dominance-of-god-op-18",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1794576688"
     },
-    "one-piece-sobre-judge-pack-vol-7|Inglés": {
-      "handle": "one-piece-sobre-judge-pack-vol-7",
-      "nombre": "One Piece Sobre Judge Pack Vol. 7",
-      "tipo": "Sobre",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "6.99",
-      "url": "https://pokemillon.com/products/one-piece-sobre-judge-pack-vol-7",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/870124.png?v=1779888510"
-    },
-    "one-piece-sobre-judge-pack-vol-7|Japonés": {
-      "handle": "one-piece-sobre-judge-pack-vol-7",
-      "nombre": "One Piece Sobre Judge Pack Vol. 7",
-      "tipo": "Sobre",
-      "idioma": "Japonés",
-      "estado": "AGOTADO",
-      "precio": "0.99",
-      "url": "https://pokemillon.com/products/one-piece-sobre-judge-pack-vol-7",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/870124.png?v=1779888510"
-    },
     "one-piece-sobre-prb-02|Inglés": {
       "handle": "one-piece-sobre-prb-02",
       "nombre": "One Piece Sobre PRB02 The Best vol.2 Premium Collection",
@@ -862,6 +842,26 @@
       "url": "https://pokemillon.com/products/one-piece-sobre-prb-02",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/PRB-02_Sobre_JAPONES_Pokemillon.webp?v=1767916327"
     },
+    "one-piece-sobre-judge-pack-vol-7|Inglés": {
+      "handle": "one-piece-sobre-judge-pack-vol-7",
+      "nombre": "One Piece Sobre Judge Pack Vol. 7",
+      "tipo": "Sobre",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "6.99",
+      "url": "https://pokemillon.com/products/one-piece-sobre-judge-pack-vol-7",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/870124.png?v=1779888510"
+    },
+    "one-piece-sobre-judge-pack-vol-7|Japonés": {
+      "handle": "one-piece-sobre-judge-pack-vol-7",
+      "nombre": "One Piece Sobre Judge Pack Vol. 7",
+      "tipo": "Sobre",
+      "idioma": "Japonés",
+      "estado": "AGOTADO",
+      "precio": "0.99",
+      "url": "https://pokemillon.com/products/one-piece-sobre-judge-pack-vol-7",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/870124.png?v=1779888510"
+    },
     "one-piece-sobre-st-15-st-20-release-event-pack|Inglés": {
       "handle": "one-piece-sobre-st-15-st-20-release-event-pack",
       "nombre": "One Piece Sobre ST-15 - ST-20 Release Event Pack",
@@ -881,26 +881,6 @@
       "precio": "0.90",
       "url": "https://pokemillon.com/products/one-piece-sobre-st-15-st-20-release-event-pack",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/794695.png?v=1782469968"
-    },
-    "one-piece-sobre-judge-pack-vol-3|Japonés": {
-      "handle": "one-piece-sobre-judge-pack-vol-3",
-      "nombre": "One Piece Sobre Judge Pack Vol.3",
-      "tipo": "Sobre",
-      "idioma": "Japonés",
-      "estado": "AGOTADO",
-      "precio": "0.99",
-      "url": "https://pokemillon.com/products/one-piece-sobre-judge-pack-vol-3",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/780227.png?v=1784295332"
-    },
-    "one-piece-sobre-judge-pack-vol-3|Inglés": {
-      "handle": "one-piece-sobre-judge-pack-vol-3",
-      "nombre": "One Piece Sobre Judge Pack Vol.3",
-      "tipo": "Sobre",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "11.99",
-      "url": "https://pokemillon.com/products/one-piece-sobre-judge-pack-vol-3",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/780227.png?v=1784295332"
     },
     "one-piece-sobre-op-01|Inglés": {
       "handle": "one-piece-sobre-op-01",
@@ -931,6 +911,26 @@
       "precio": "4.90",
       "url": "https://pokemillon.com/products/one-piece-sobre-op-01",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-11-04190007.png?v=1796247575"
+    },
+    "one-piece-sobre-judge-pack-vol-3|Japonés": {
+      "handle": "one-piece-sobre-judge-pack-vol-3",
+      "nombre": "One Piece Sobre Judge Pack Vol.3",
+      "tipo": "Sobre",
+      "idioma": "Japonés",
+      "estado": "AGOTADO",
+      "precio": "0.99",
+      "url": "https://pokemillon.com/products/one-piece-sobre-judge-pack-vol-3",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/780227.png?v=1784295332"
+    },
+    "one-piece-sobre-judge-pack-vol-3|Inglés": {
+      "handle": "one-piece-sobre-judge-pack-vol-3",
+      "nombre": "One Piece Sobre Judge Pack Vol.3",
+      "tipo": "Sobre",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "11.99",
+      "url": "https://pokemillon.com/products/one-piece-sobre-judge-pack-vol-3",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/780227.png?v=1784295332"
     },
     "copia-one-piece-caja-24-sobres-op-07-ingles-2024|Inglés": {
       "handle": "copia-one-piece-caja-24-sobres-op-07-ingles-2024",
