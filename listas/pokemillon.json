@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-08 09:52 UTC",
+  "actualizado": "2026-12-08 23:07 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -352,6 +352,26 @@
       "url": "https://pokemillon.com/products/one-piece-sobre-welcome-pack-vol1",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/804766.png?v=1782469968"
     },
+    "one-piece-op18|Inglés": {
+      "handle": "one-piece-op18",
+      "nombre": "One Piece | Caja 24 Sobres OP18 The Dominance of God",
+      "tipo": "Caja",
+      "idioma": "Inglés",
+      "estado": "DISPONIBLE",
+      "precio": "159.90",
+      "url": "https://pokemillon.com/products/one-piece-op18",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1796735625"
+    },
+    "one-piece-op18|Japonés": {
+      "handle": "one-piece-op18",
+      "nombre": "One Piece | Caja 24 Sobres OP18 The Dominance of God",
+      "tipo": "Caja",
+      "idioma": "Japonés",
+      "estado": "DISPONIBLE",
+      "precio": "89.90",
+      "url": "https://pokemillon.com/products/one-piece-op18",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1796735625"
+    },
     "one-piece-dp12|Inglés": {
       "handle": "one-piece-dp12",
       "nombre": "OP17 One Piece DP12 The World's Strongest Warriors OP17",
@@ -391,26 +411,6 @@
       "precio": "7.99",
       "url": "https://pokemillon.com/products/one-piece-sobre-op13",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-13_Sobre_Japones_Pokemillon.png?v=1787964357"
-    },
-    "one-piece-op18|Inglés": {
-      "handle": "one-piece-op18",
-      "nombre": "One Piece | Caja 24 Sobres OP18 The Dominance of God",
-      "tipo": "Caja",
-      "idioma": "Inglés",
-      "estado": "DISPONIBLE",
-      "precio": "159.90",
-      "url": "https://pokemillon.com/products/one-piece-op18",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1794576433"
-    },
-    "one-piece-op18|Japonés": {
-      "handle": "one-piece-op18",
-      "nombre": "One Piece | Caja 24 Sobres OP18 The Dominance of God",
-      "tipo": "Caja",
-      "idioma": "Japonés",
-      "estado": "DISPONIBLE",
-      "precio": "89.90",
-      "url": "https://pokemillon.com/products/one-piece-op18",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1794576433"
     },
     "one-piece-caja-24-sobres-kingdoms-of-intrigue|Inglés": {
       "handle": "one-piece-caja-24-sobres-kingdoms-of-intrigue",
@@ -622,6 +622,26 @@
       "url": "https://pokemillon.com/products/one-piece-mazo-de-iniciacion-de-luffy-gear-5-st-21-ingles-2024",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2025-03-12_014839.png?v=1747278354"
     },
+    "one-piece-sobre-op15-adventure-on-kami-s-island|Inglés": {
+      "handle": "one-piece-sobre-op15-adventure-on-kami-s-island",
+      "nombre": "One Piece Sobre OP15 Adventure on KAMI’s Island",
+      "tipo": "Sobre",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "8.99",
+      "url": "https://pokemillon.com/products/one-piece-sobre-op15-adventure-on-kami-s-island",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20260227_183241_X.jpg?v=1773573360"
+    },
+    "one-piece-sobre-op15-adventure-on-kami-s-island|Japonés": {
+      "handle": "one-piece-sobre-op15-adventure-on-kami-s-island",
+      "nombre": "One Piece Sobre OP15 Adventure on KAMI’s Island",
+      "tipo": "Sobre",
+      "idioma": "Japonés",
+      "estado": "DISPONIBLE",
+      "precio": "5.99",
+      "url": "https://pokemillon.com/products/one-piece-sobre-op15-adventure-on-kami-s-island",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20260227_183241_X.jpg?v=1773573360"
+    },
     "one-piece-dp10|?": {
       "handle": "one-piece-dp10",
       "nombre": "One Piece | OP15 Double Pack Set DP-10 Adventure on KAMI’s Island",
@@ -651,26 +671,6 @@
       "precio": "99.90",
       "url": "https://pokemillon.com/products/one-piece-double-pack-set-dp-05-ingles-2024",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2024-12-02_214251.png?v=1754155387"
-    },
-    "one-piece-sobre-op15-adventure-on-kami-s-island|Inglés": {
-      "handle": "one-piece-sobre-op15-adventure-on-kami-s-island",
-      "nombre": "One Piece Sobre OP15 Adventure on KAMI’s Island",
-      "tipo": "Sobre",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "8.99",
-      "url": "https://pokemillon.com/products/one-piece-sobre-op15-adventure-on-kami-s-island",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20260227_183241_X.jpg?v=1773573360"
-    },
-    "one-piece-sobre-op15-adventure-on-kami-s-island|Japonés": {
-      "handle": "one-piece-sobre-op15-adventure-on-kami-s-island",
-      "nombre": "One Piece Sobre OP15 Adventure on KAMI’s Island",
-      "tipo": "Sobre",
-      "idioma": "Japonés",
-      "estado": "DISPONIBLE",
-      "precio": "5.99",
-      "url": "https://pokemillon.com/products/one-piece-sobre-op15-adventure-on-kami-s-island",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20260227_183241_X.jpg?v=1773573360"
     },
     "double-pack-op-11-en|Inglés": {
       "handle": "double-pack-op-11-en",
@@ -810,7 +810,7 @@
       "estado": "DISPONIBLE",
       "precio": "6.69",
       "url": "https://pokemillon.com/products/one-piece-sobre-op18-the-dominance-of-god-op-18",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1794576688"
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
     },
     "one-piece-sobre-op18-the-dominance-of-god-op-18|Japonés": {
       "handle": "one-piece-sobre-op18-the-dominance-of-god-op-18",
@@ -820,7 +820,7 @@
       "estado": "DISPONIBLE",
       "precio": "4.16",
       "url": "https://pokemillon.com/products/one-piece-sobre-op18-the-dominance-of-god-op-18",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1794576688"
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
     },
     "one-piece-sobre-prb-02|Inglés": {
       "handle": "one-piece-sobre-prb-02",
