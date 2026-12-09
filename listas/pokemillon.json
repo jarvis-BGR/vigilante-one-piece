@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-08 23:07 UTC",
+  "actualizado": "2026-12-09 09:44 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -360,7 +360,7 @@
       "estado": "DISPONIBLE",
       "precio": "159.90",
       "url": "https://pokemillon.com/products/one-piece-op18",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1796735625"
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1796774866"
     },
     "one-piece-op18|Japonés": {
       "handle": "one-piece-op18",
@@ -370,7 +370,7 @@
       "estado": "DISPONIBLE",
       "precio": "89.90",
       "url": "https://pokemillon.com/products/one-piece-op18",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1796735625"
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1796774866"
     },
     "one-piece-dp12|Inglés": {
       "handle": "one-piece-dp12",
@@ -802,24 +802,24 @@
       "url": "https://pokemillon.com/products/caja-24-sobres-eb01",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Eb-01__Mejor_Carta_Pokemillon.png?v=1767917451"
     },
-    "one-piece-sobre-op18-the-dominance-of-god-op-18|Inglés": {
-      "handle": "one-piece-sobre-op18-the-dominance-of-god-op-18",
+    "op18-sobre|Inglés": {
+      "handle": "op18-sobre",
       "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
       "tipo": "Sobre",
       "idioma": "Inglés",
       "estado": "DISPONIBLE",
       "precio": "6.69",
-      "url": "https://pokemillon.com/products/one-piece-sobre-op18-the-dominance-of-god-op-18",
+      "url": "https://pokemillon.com/products/op18-sobre",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
     },
-    "one-piece-sobre-op18-the-dominance-of-god-op-18|Japonés": {
-      "handle": "one-piece-sobre-op18-the-dominance-of-god-op-18",
+    "op18-sobre|Japonés": {
+      "handle": "op18-sobre",
       "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
       "tipo": "Sobre",
       "idioma": "Japonés",
       "estado": "DISPONIBLE",
       "precio": "4.16",
-      "url": "https://pokemillon.com/products/one-piece-sobre-op18-the-dominance-of-god-op-18",
+      "url": "https://pokemillon.com/products/op18-sobre",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
     },
     "one-piece-sobre-prb-02|Inglés": {
@@ -1384,7 +1384,7 @@
     },
     "one-piece|?": {
       "handle": "one-piece",
-      "nombre": "One Piece | Caja 50 Sobres One Piece: The Great age of Pirates",
+      "nombre": "One Piece | Caja 50 Sobres One Piece: The Great Age of Pirates",
       "tipo": "Caja",
       "idioma": "?",
       "estado": "AGOTADO",
