@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-13 07:19 UTC",
+  "actualizado": "2026-12-14 00:31 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -37,7 +37,7 @@
       "nombre": "One Piece Caja 24 Sobres OP15 Adventure on KAMI’s Island",
       "tipo": "Caja",
       "idioma": "Japonés",
-      "estado": "AGOTADO",
+      "estado": "DISPONIBLE",
       "precio": "99.90",
       "url": "https://pokemillon.com/products/op-15-caja",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-15__Mejor_Carta_Pokemillon.png?v=1773156371"
@@ -137,8 +137,8 @@
       "nombre": "One Piece Caja 24 Sobres OP14 The Azure Sea's Seven EB04",
       "tipo": "Caja",
       "idioma": "Japonés",
-      "estado": "AGOTADO",
-      "precio": "74.99",
+      "estado": "DISPONIBLE",
+      "precio": "79.99",
       "url": "https://pokemillon.com/products/caja-op-14-the-azure-sea-seven",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-14_Mejor_Carta_Pokemillon.png?v=1771337446"
     },
@@ -158,7 +158,7 @@
       "tipo": "Caja",
       "idioma": "Japonés",
       "estado": "DISPONIBLE",
-      "precio": "149.90",
+      "precio": "99.90",
       "url": "https://pokemillon.com/products/op-16-the-time-of-the-battle",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/op16-booster-box.png?v=1781758200"
     },
@@ -218,7 +218,7 @@
       "tipo": "Caja",
       "idioma": "Japonés",
       "estado": "DISPONIBLE",
-      "precio": "119.95",
+      "precio": "99.95",
       "url": "https://pokemillon.com/products/caja-op17",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/rn-image_picker_lib_temp_bfeb4abb-ae08-43be-ac20-7c39c658b750.jpg?v=1787158517"
     },
@@ -347,8 +347,8 @@
       "nombre": "One Piece | Caja 24 Sobres OP18 The Dominance of God",
       "tipo": "Caja",
       "idioma": "Japonés",
-      "estado": "AGOTADO",
-      "precio": "89.90",
+      "estado": "DISPONIBLE",
+      "precio": "69.90",
       "url": "https://pokemillon.com/products/one-piece-op18",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1796774866"
     },
@@ -482,6 +482,16 @@
       "url": "https://pokemillon.com/products/one-piece-sobre-op16",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/one-piece-card-game-booster-pack-the-moment-of-decisive-battle-o-922951.4.webp?v=1779925435"
     },
+    "one-piece-double-pack-dp-13-op18-the-dominance-of-god|Inglés": {
+      "handle": "one-piece-double-pack-dp-13-op18-the-dominance-of-god",
+      "nombre": "One Piece | Double Pack [DP13] OP18 The Dominance of God",
+      "tipo": "Double Pack",
+      "idioma": "Inglés",
+      "estado": "DISPONIBLE",
+      "precio": "32.90",
+      "url": "https://pokemillon.com/products/one-piece-double-pack-dp-13-op18-the-dominance-of-god",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-25174350.png?v=1793233144"
+    },
     "event-pack-vol-4|Japonés": {
       "handle": "event-pack-vol-4",
       "nombre": "One Piece Sobre Event Pack Vol. 4",
@@ -501,16 +511,6 @@
       "precio": "5.99",
       "url": "https://pokemillon.com/products/event-pack-vol-4",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/773436.png?v=1779284010"
-    },
-    "one-piece-double-pack-dp-13-op18-the-dominance-of-god|Inglés": {
-      "handle": "one-piece-double-pack-dp-13-op18-the-dominance-of-god",
-      "nombre": "One Piece | Double Pack [DP13] OP18 The Dominance of God",
-      "tipo": "Double Pack",
-      "idioma": "Inglés",
-      "estado": "DISPONIBLE",
-      "precio": "32.90",
-      "url": "https://pokemillon.com/products/one-piece-double-pack-dp-13-op18-the-dominance-of-god",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-25174350.png?v=1793233144"
     },
     "one-piece-dp-09-the-azure-seas-seven-op-14|Inglés": {
       "handle": "one-piece-dp-09-the-azure-seas-seven-op-14",
@@ -558,7 +558,7 @@
       "tipo": "Caja",
       "idioma": "Japonés",
       "estado": "DISPONIBLE",
-      "precio": "142.90",
+      "precio": "102.90",
       "url": "https://pokemillon.com/products/one-piece-eb-05",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/EB05.png?v=1796247436"
     },
@@ -1337,8 +1337,8 @@
       "nombre": "One Piece | Sobres OP-05 Awakening of the New Era",
       "tipo": "Sobre",
       "idioma": "Japonés",
-      "estado": "AGOTADO",
-      "precio": "9.90",
+      "estado": "PREVENTA",
+      "precio": "5.90",
       "url": "https://pokemillon.com/products/one-piece-sobres-op-05-awakening-of-the-new-era",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-17211303.png?v=1782470483"
     },
