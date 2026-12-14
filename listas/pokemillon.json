@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-14 00:31 UTC",
+  "actualizado": "2026-12-14 18:33 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -82,26 +82,6 @@
       "url": "https://pokemillon.com/products/caja-prb-01",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/PRB-01__Mejor_Carta_Pokemillon.png?v=1771253740"
     },
-    "caja-op10|Inglés": {
-      "handle": "caja-op10",
-      "nombre": "One Piece Caja 24 Sobres OP10 Royal Blood",
-      "tipo": "Caja",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "179.90",
-      "url": "https://pokemillon.com/products/caja-op10",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Op-10_Mejor_Carta_Pokemillon.png?v=1767916537"
-    },
-    "caja-op10|Japonés": {
-      "handle": "caja-op10",
-      "nombre": "One Piece Caja 24 Sobres OP10 Royal Blood",
-      "tipo": "Caja",
-      "idioma": "Japonés",
-      "estado": "AGOTADO",
-      "precio": "96.90",
-      "url": "https://pokemillon.com/products/caja-op10",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Op-10_Mejor_Carta_Pokemillon.png?v=1767916537"
-    },
     "caja-memorial-eb-03|Inglés": {
       "handle": "caja-memorial-eb-03",
       "nombre": "One Piece Caja 24 Sobres Memorial Collection EB03 - Heroines Edition",
@@ -121,6 +101,26 @@
       "precio": "124.90",
       "url": "https://pokemillon.com/products/caja-memorial-eb-03",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/EB-03__Mejor_Carta_Pokemillon.png?v=1771254587"
+    },
+    "caja-op10|Inglés": {
+      "handle": "caja-op10",
+      "nombre": "One Piece Caja 24 Sobres OP10 Royal Blood",
+      "tipo": "Caja",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "179.90",
+      "url": "https://pokemillon.com/products/caja-op10",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Op-10_Mejor_Carta_Pokemillon.png?v=1767916537"
+    },
+    "caja-op10|Japonés": {
+      "handle": "caja-op10",
+      "nombre": "One Piece Caja 24 Sobres OP10 Royal Blood",
+      "tipo": "Caja",
+      "idioma": "Japonés",
+      "estado": "AGOTADO",
+      "precio": "96.90",
+      "url": "https://pokemillon.com/products/caja-op10",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Op-10_Mejor_Carta_Pokemillon.png?v=1767916537"
     },
     "caja-op-14-the-azure-sea-seven|Inglés": {
       "handle": "caja-op-14-the-azure-sea-seven",
@@ -452,16 +452,6 @@
       "url": "https://pokemillon.com/products/one-piece-caja-24-sobres-paramount-war-op-02",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/products/One-Piece-OP-02-Paramount-War-Jokers-Lair.webp?v=1753228556"
     },
-    "one-piece-double-pack-set-vol-5-ingles-2023|Inglés": {
-      "handle": "one-piece-double-pack-set-vol-5-ingles-2023",
-      "nombre": "One Piece | Double Pack Set DP-05 OP-08 Two Legends Inglés 2024",
-      "tipo": "Double Pack",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "11.90",
-      "url": "https://pokemillon.com/products/one-piece-double-pack-set-vol-5-ingles-2023",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2024-09-01_185919.png?v=1754154896"
-    },
     "one-piece-sobre-op16|Inglés": {
       "handle": "one-piece-sobre-op16",
       "nombre": "One Piece | Sobre OP16 The Time of the Battle",
@@ -481,6 +471,16 @@
       "precio": "6.99",
       "url": "https://pokemillon.com/products/one-piece-sobre-op16",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/one-piece-card-game-booster-pack-the-moment-of-decisive-battle-o-922951.4.webp?v=1779925435"
+    },
+    "one-piece-double-pack-set-vol-5-ingles-2023|Inglés": {
+      "handle": "one-piece-double-pack-set-vol-5-ingles-2023",
+      "nombre": "One Piece | Double Pack Set DP-05 OP-08 Two Legends Inglés 2024",
+      "tipo": "Double Pack",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "11.90",
+      "url": "https://pokemillon.com/products/one-piece-double-pack-set-vol-5-ingles-2023",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2024-09-01_185919.png?v=1754154896"
     },
     "one-piece-double-pack-dp-13-op18-the-dominance-of-god|Inglés": {
       "handle": "one-piece-double-pack-dp-13-op18-the-dominance-of-god",
@@ -582,6 +582,26 @@
       "url": "https://pokemillon.com/products/one-piece-sobre-eb03",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/IMG_6440.webp?v=1771254587"
     },
+    "op18-sobre|Inglés": {
+      "handle": "op18-sobre",
+      "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
+      "tipo": "Sobre",
+      "idioma": "Inglés",
+      "estado": "DISPONIBLE",
+      "precio": "6.69",
+      "url": "https://pokemillon.com/products/op18-sobre",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
+    },
+    "op18-sobre|Japonés": {
+      "handle": "op18-sobre",
+      "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
+      "tipo": "Sobre",
+      "idioma": "Japonés",
+      "estado": "DISPONIBLE",
+      "precio": "4.16",
+      "url": "https://pokemillon.com/products/op18-sobre",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
+    },
     "caja-24-sobres-pilars-of-strength|Inglés": {
       "handle": "caja-24-sobres-pilars-of-strength",
       "nombre": "One Piece Caja 24 Sobres OP03 Pillars of Strength",
@@ -601,16 +621,6 @@
       "precio": "79.90",
       "url": "https://pokemillon.com/products/caja-24-sobres-pilars-of-strength",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-3-Pillars-of-Strenght-pokemillon.png?v=1753228917"
-    },
-    "one-piece-dp-08-legacy-of-the-master-op-12|Inglés": {
-      "handle": "one-piece-dp-08-legacy-of-the-master-op-12",
-      "nombre": "One Piece | DP-08 Legacy of the Master OP-12",
-      "tipo": "Double Pack",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "13.90",
-      "url": "https://pokemillon.com/products/one-piece-dp-08-legacy-of-the-master-op-12",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2025-08-08122245.png?v=1757011161"
     },
     "one-piece-sobre-op15-adventure-on-kami-s-island|Inglés": {
       "handle": "one-piece-sobre-op15-adventure-on-kami-s-island",
@@ -632,6 +642,16 @@
       "url": "https://pokemillon.com/products/one-piece-sobre-op15-adventure-on-kami-s-island",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20260227_183241_X.jpg?v=1773573360"
     },
+    "one-piece-dp-08-legacy-of-the-master-op-12|Inglés": {
+      "handle": "one-piece-dp-08-legacy-of-the-master-op-12",
+      "nombre": "One Piece | DP-08 Legacy of the Master OP-12",
+      "tipo": "Double Pack",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "13.90",
+      "url": "https://pokemillon.com/products/one-piece-dp-08-legacy-of-the-master-op-12",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2025-08-08122245.png?v=1757011161"
+    },
     "one-piece-mazo-de-iniciacion-de-luffy-gear-5-st-21-ingles-2024|Inglés": {
       "handle": "one-piece-mazo-de-iniciacion-de-luffy-gear-5-st-21-ingles-2024",
       "nombre": "One Piece | Mazo Ultra Deck de Luffy Gear 5 ST-21 + Sobre Bonus Inglés 2025",
@@ -652,26 +672,6 @@
       "url": "https://pokemillon.com/products/one-piece-dp10",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/DP-10_One_Piece_Caja_Pokemillon.png?v=1775082972"
     },
-    "op18-sobre|Inglés": {
-      "handle": "op18-sobre",
-      "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
-      "tipo": "Sobre",
-      "idioma": "Inglés",
-      "estado": "DISPONIBLE",
-      "precio": "6.69",
-      "url": "https://pokemillon.com/products/op18-sobre",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
-    },
-    "op18-sobre|Japonés": {
-      "handle": "op18-sobre",
-      "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
-      "tipo": "Sobre",
-      "idioma": "Japonés",
-      "estado": "DISPONIBLE",
-      "precio": "4.16",
-      "url": "https://pokemillon.com/products/op18-sobre",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
-    },
     "one-piece-caja-aprende-a-jugar|Inglés": {
       "handle": "one-piece-caja-aprende-a-jugar",
       "nombre": "One Piece | Caja Aprende a Jugar",
@@ -691,6 +691,26 @@
       "precio": "99.90",
       "url": "https://pokemillon.com/products/one-piece-double-pack-set-dp-05-ingles-2024",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2024-12-02_214251.png?v=1754155387"
+    },
+    "one-piece-op15-sobre-adventure-on-kamis-island|Inglés": {
+      "handle": "one-piece-op15-sobre-adventure-on-kamis-island",
+      "nombre": "One Piece OP15 Sobre Adventure On Kami's Island Dash Pack",
+      "tipo": "Sobre",
+      "idioma": "Inglés",
+      "estado": "DISPONIBLE",
+      "precio": "9.90",
+      "url": "https://pokemillon.com/products/one-piece-op15-sobre-adventure-on-kamis-island",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/883936.png?v=1780924103"
+    },
+    "one-piece-op15-sobre-adventure-on-kamis-island|Japonés": {
+      "handle": "one-piece-op15-sobre-adventure-on-kamis-island",
+      "nombre": "One Piece OP15 Sobre Adventure On Kami's Island Dash Pack",
+      "tipo": "Sobre",
+      "idioma": "Japonés",
+      "estado": "AGOTADO",
+      "precio": "1.00",
+      "url": "https://pokemillon.com/products/one-piece-op15-sobre-adventure-on-kamis-island",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/883936.png?v=1780924103"
     },
     "double-pack-op-11-en|Inglés": {
       "handle": "double-pack-op-11-en",
@@ -721,26 +741,6 @@
       "precio": "6.90",
       "url": "https://pokemillon.com/products/one-piece-sobres-eb05-heroines-edition-vol-2",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-10-28_002757.png?v=1793233162"
-    },
-    "one-piece-op15-sobre-adventure-on-kamis-island|Inglés": {
-      "handle": "one-piece-op15-sobre-adventure-on-kamis-island",
-      "nombre": "One Piece OP15 Sobre Adventure On Kami's Island Dash Pack",
-      "tipo": "Sobre",
-      "idioma": "Inglés",
-      "estado": "DISPONIBLE",
-      "precio": "9.90",
-      "url": "https://pokemillon.com/products/one-piece-op15-sobre-adventure-on-kamis-island",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/883936.png?v=1780924103"
-    },
-    "one-piece-op15-sobre-adventure-on-kamis-island|Japonés": {
-      "handle": "one-piece-op15-sobre-adventure-on-kamis-island",
-      "nombre": "One Piece OP15 Sobre Adventure On Kami's Island Dash Pack",
-      "tipo": "Sobre",
-      "idioma": "Japonés",
-      "estado": "AGOTADO",
-      "precio": "1.00",
-      "url": "https://pokemillon.com/products/one-piece-op15-sobre-adventure-on-kamis-island",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/883936.png?v=1780924103"
     },
     "sobre-op10-royal-blood-release-event-packone-piece|Japonés": {
       "handle": "sobre-op10-royal-blood-release-event-packone-piece",
@@ -862,26 +862,6 @@
       "url": "https://pokemillon.com/products/one-piece-sobre-judge-pack-vol-7",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/870124.png?v=1779888510"
     },
-    "one-piece-sobre-st-15-st-20-release-event-pack|Inglés": {
-      "handle": "one-piece-sobre-st-15-st-20-release-event-pack",
-      "nombre": "One Piece Sobre ST-15 - ST-20 Release Event Pack",
-      "tipo": "Sobre",
-      "idioma": "Inglés",
-      "estado": "DISPONIBLE",
-      "precio": "7.90",
-      "url": "https://pokemillon.com/products/one-piece-sobre-st-15-st-20-release-event-pack",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/794695.png?v=1782469968"
-    },
-    "one-piece-sobre-st-15-st-20-release-event-pack|Japonés": {
-      "handle": "one-piece-sobre-st-15-st-20-release-event-pack",
-      "nombre": "One Piece Sobre ST-15 - ST-20 Release Event Pack",
-      "tipo": "Sobre",
-      "idioma": "Japonés",
-      "estado": "AGOTADO",
-      "precio": "0.90",
-      "url": "https://pokemillon.com/products/one-piece-sobre-st-15-st-20-release-event-pack",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/794695.png?v=1782469968"
-    },
     "one-piece-sobre-op-01|Inglés": {
       "handle": "one-piece-sobre-op-01",
       "nombre": "One Piece | Sobres Romance Dawn OP-01",
@@ -911,6 +891,26 @@
       "precio": "4.90",
       "url": "https://pokemillon.com/products/one-piece-sobre-op-01",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-11-04190007.png?v=1796247575"
+    },
+    "one-piece-sobre-st-15-st-20-release-event-pack|Inglés": {
+      "handle": "one-piece-sobre-st-15-st-20-release-event-pack",
+      "nombre": "One Piece Sobre ST-15 - ST-20 Release Event Pack",
+      "tipo": "Sobre",
+      "idioma": "Inglés",
+      "estado": "DISPONIBLE",
+      "precio": "7.90",
+      "url": "https://pokemillon.com/products/one-piece-sobre-st-15-st-20-release-event-pack",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/794695.png?v=1782469968"
+    },
+    "one-piece-sobre-st-15-st-20-release-event-pack|Japonés": {
+      "handle": "one-piece-sobre-st-15-st-20-release-event-pack",
+      "nombre": "One Piece Sobre ST-15 - ST-20 Release Event Pack",
+      "tipo": "Sobre",
+      "idioma": "Japonés",
+      "estado": "AGOTADO",
+      "precio": "0.90",
+      "url": "https://pokemillon.com/products/one-piece-sobre-st-15-st-20-release-event-pack",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/794695.png?v=1782469968"
     },
     "one-piece-sobre-judge-pack-vol-3|Japonés": {
       "handle": "one-piece-sobre-judge-pack-vol-3",
@@ -1142,6 +1142,26 @@
       "url": "https://pokemillon.com/products/one-piece-heroines-campaign-dash-pack",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/873870.png?v=1781391166"
     },
+    "one-piece-sobres-op-05-awakening-of-the-new-era|Inglés": {
+      "handle": "one-piece-sobres-op-05-awakening-of-the-new-era",
+      "nombre": "One Piece | Sobres OP-05 Awakening of the New Era",
+      "tipo": "Sobre",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "19.90",
+      "url": "https://pokemillon.com/products/one-piece-sobres-op-05-awakening-of-the-new-era",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-17211303.png?v=1782470483"
+    },
+    "one-piece-sobres-op-05-awakening-of-the-new-era|Japonés": {
+      "handle": "one-piece-sobres-op-05-awakening-of-the-new-era",
+      "nombre": "One Piece | Sobres OP-05 Awakening of the New Era",
+      "tipo": "Sobre",
+      "idioma": "Japonés",
+      "estado": "PREVENTA",
+      "precio": "5.90",
+      "url": "https://pokemillon.com/products/one-piece-sobres-op-05-awakening-of-the-new-era",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-17211303.png?v=1782470483"
+    },
     "one-piece-1st-anniversary-set-box-japones-2023|Japonés": {
       "handle": "one-piece-1st-anniversary-set-box-japones-2023",
       "nombre": "One Piece | 1st Anniversary Set Box",
@@ -1322,26 +1342,6 @@
       "url": "https://pokemillon.com/products/one-piece-sobres-op-03-pillars-of-strength-copia",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-17211716.png?v=1782470472"
     },
-    "one-piece-sobres-op-05-awakening-of-the-new-era|Inglés": {
-      "handle": "one-piece-sobres-op-05-awakening-of-the-new-era",
-      "nombre": "One Piece | Sobres OP-05 Awakening of the New Era",
-      "tipo": "Sobre",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "19.90",
-      "url": "https://pokemillon.com/products/one-piece-sobres-op-05-awakening-of-the-new-era",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-17211303.png?v=1782470483"
-    },
-    "one-piece-sobres-op-05-awakening-of-the-new-era|Japonés": {
-      "handle": "one-piece-sobres-op-05-awakening-of-the-new-era",
-      "nombre": "One Piece | Sobres OP-05 Awakening of the New Era",
-      "tipo": "Sobre",
-      "idioma": "Japonés",
-      "estado": "PREVENTA",
-      "precio": "5.90",
-      "url": "https://pokemillon.com/products/one-piece-sobres-op-05-awakening-of-the-new-era",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-17211303.png?v=1782470483"
-    },
     "one-piece-sobre-op-07-500-years-into-the-future|Inglés": {
       "handle": "one-piece-sobre-op-07-500-years-into-the-future",
       "nombre": "One Piece | Sobre OP-07 500 Years Into The Future",
@@ -1487,7 +1487,7 @@
       "nombre": "One Piece | Sabo P-044 Celebration Pack",
       "tipo": "Sobre",
       "idioma": "?",
-      "estado": "DISPONIBLE",
+      "estado": "AGOTADO",
       "precio": "99.90",
       "url": "https://pokemillon.com/products/one-piece-sabo-law-p-044-celebration-pack",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-11-13002533.png?v=1796247635"
