@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-16 08:22 UTC",
+  "actualizado": "2026-12-16 19:17 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -492,6 +492,26 @@
       "url": "https://pokemillon.com/products/one-piece-double-pack-dp-13-op18-the-dominance-of-god",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-25174350.png?v=1793233144"
     },
+    "op18-sobre|Inglés": {
+      "handle": "op18-sobre",
+      "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
+      "tipo": "Sobre",
+      "idioma": "Inglés",
+      "estado": "DISPONIBLE",
+      "precio": "6.69",
+      "url": "https://pokemillon.com/products/op18-sobre",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
+    },
+    "op18-sobre|Japonés": {
+      "handle": "op18-sobre",
+      "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
+      "tipo": "Sobre",
+      "idioma": "Japonés",
+      "estado": "DISPONIBLE",
+      "precio": "4.16",
+      "url": "https://pokemillon.com/products/op18-sobre",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
+    },
     "event-pack-vol-4|Japonés": {
       "handle": "event-pack-vol-4",
       "nombre": "One Piece Sobre Event Pack Vol. 4",
@@ -531,26 +551,6 @@
       "precio": "0.90",
       "url": "https://pokemillon.com/products/one-piece-op14-the-azure-seas-seven-dash-pack",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/867188.png?v=1779283831"
-    },
-    "op18-sobre|Inglés": {
-      "handle": "op18-sobre",
-      "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
-      "tipo": "Sobre",
-      "idioma": "Inglés",
-      "estado": "DISPONIBLE",
-      "precio": "6.69",
-      "url": "https://pokemillon.com/products/op18-sobre",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
-    },
-    "op18-sobre|Japonés": {
-      "handle": "op18-sobre",
-      "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
-      "tipo": "Sobre",
-      "idioma": "Japonés",
-      "estado": "DISPONIBLE",
-      "precio": "4.16",
-      "url": "https://pokemillon.com/products/op18-sobre",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
     },
     "one-piece-dp-09-the-azure-seas-seven-op-14|Inglés": {
       "handle": "one-piece-dp-09-the-azure-seas-seven-op-14",
