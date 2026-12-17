@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-16 19:17 UTC",
+  "actualizado": "2026-12-17 01:42 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -724,7 +724,7 @@
     },
     "one-piece-sobres-eb05-heroines-edition-vol-2|Inglés": {
       "handle": "one-piece-sobres-eb05-heroines-edition-vol-2",
-      "nombre": "One Piece | Sobre EB05 Heroines Edition Vol 2",
+      "nombre": "One Piece Sobre EB05 Heroines Edition Vol 2",
       "tipo": "Sobre",
       "idioma": "Inglés",
       "estado": "AGOTADO",
@@ -734,7 +734,7 @@
     },
     "one-piece-sobres-eb05-heroines-edition-vol-2|Japonés": {
       "handle": "one-piece-sobres-eb05-heroines-edition-vol-2",
-      "nombre": "One Piece | Sobre EB05 Heroines Edition Vol 2",
+      "nombre": "One Piece Sobre EB05 Heroines Edition Vol 2",
       "tipo": "Sobre",
       "idioma": "Japonés",
       "estado": "DISPONIBLE",
@@ -864,7 +864,7 @@
     },
     "one-piece-sobre-op-01|Inglés": {
       "handle": "one-piece-sobre-op-01",
-      "nombre": "One Piece | Sobres Romance Dawn OP-01",
+      "nombre": "One Piece Sobres Romance Dawn OP-01",
       "tipo": "Sobre",
       "idioma": "Inglés",
       "estado": "AGOTADO",
@@ -874,7 +874,7 @@
     },
     "one-piece-sobre-op-01|Japonés": {
       "handle": "one-piece-sobre-op-01",
-      "nombre": "One Piece | Sobres Romance Dawn OP-01",
+      "nombre": "One Piece Sobres Romance Dawn OP-01",
       "tipo": "Sobre",
       "idioma": "Japonés",
       "estado": "DISPONIBLE",
@@ -884,7 +884,7 @@
     },
     "one-piece-sobre-op-01|?": {
       "handle": "one-piece-sobre-op-01",
-      "nombre": "One Piece | Sobres Romance Dawn OP-01",
+      "nombre": "One Piece Sobres Romance Dawn OP-01",
       "tipo": "Sobre",
       "idioma": "?",
       "estado": "AGOTADO",
@@ -1224,7 +1224,7 @@
     },
     "one-piece-trafalgar-law-p-038-cs-24-celebration-pack|?": {
       "handle": "one-piece-trafalgar-law-p-038-cs-24-celebration-pack",
-      "nombre": "One Piece | Trafalgar Law P-038 CS '24 Celebration Pack",
+      "nombre": "One Piece Trafalgar Law P-038 CS '24 Celebration Pack",
       "tipo": "Sobre",
       "idioma": "?",
       "estado": "AGOTADO",
@@ -1394,7 +1394,7 @@
     },
     "one-piece|?": {
       "handle": "one-piece",
-      "nombre": "One Piece | Caja 50 Sobres One Piece: The Great Age of Pirates",
+      "nombre": "One Piece Caja 50 Sobres One Piece: The Great Age of Pirates",
       "tipo": "Caja",
       "idioma": "?",
       "estado": "AGOTADO",
@@ -1404,7 +1404,7 @@
     },
     "one-piece-caja-12-sobres-peb-01|Inglés": {
       "handle": "one-piece-caja-12-sobres-peb-01",
-      "nombre": "One Piece | Caja 12 Sobres PEB-01",
+      "nombre": "One Piece Caja 12 Sobres PEB-01",
       "tipo": "Caja",
       "idioma": "Inglés",
       "estado": "AGOTADO",
@@ -1414,7 +1414,7 @@
     },
     "one-piece-caja-12-sobres-peb-01|Japonés": {
       "handle": "one-piece-caja-12-sobres-peb-01",
-      "nombre": "One Piece | Caja 12 Sobres PEB-01",
+      "nombre": "One Piece Caja 12 Sobres PEB-01",
       "tipo": "Caja",
       "idioma": "Japonés",
       "estado": "AGOTADO",
@@ -1424,7 +1424,7 @@
     },
     "one-piece-caja-24-sobres-eb06|Inglés": {
       "handle": "one-piece-caja-24-sobres-eb06",
-      "nombre": "One Piece | Caja 24 Sobres EB06",
+      "nombre": "One Piece Caja 24 Sobres EB06",
       "tipo": "Caja",
       "idioma": "Inglés",
       "estado": "AGOTADO",
@@ -1434,7 +1434,7 @@
     },
     "one-piece-caja-24-sobres-eb06|Japonés": {
       "handle": "one-piece-caja-24-sobres-eb06",
-      "nombre": "One Piece | Caja 24 Sobres EB06",
+      "nombre": "One Piece Caja 24 Sobres EB06",
       "tipo": "Caja",
       "idioma": "Japonés",
       "estado": "AGOTADO",
@@ -1444,7 +1444,7 @@
     },
     "one-piece-caja-24-sobres-op20|Inglés": {
       "handle": "one-piece-caja-24-sobres-op20",
-      "nombre": "One Piece | Caja 24 Sobres OP20",
+      "nombre": "One Piece Caja 24 Sobres OP20",
       "tipo": "Caja",
       "idioma": "Inglés",
       "estado": "AGOTADO",
@@ -1454,7 +1454,7 @@
     },
     "one-piece-caja-24-sobres-op20|Japonés": {
       "handle": "one-piece-caja-24-sobres-op20",
-      "nombre": "One Piece | Caja 24 Sobres OP20",
+      "nombre": "One Piece Caja 24 Sobres OP20",
       "tipo": "Caja",
       "idioma": "Japonés",
       "estado": "AGOTADO",
@@ -1464,7 +1464,7 @@
     },
     "one-piece-caja-24-sobres-op19|Inglés": {
       "handle": "one-piece-caja-24-sobres-op19",
-      "nombre": "One Piece | Caja 24 Sobres OP19",
+      "nombre": "One Piece Caja 24 Sobres OP19",
       "tipo": "Caja",
       "idioma": "Inglés",
       "estado": "AGOTADO",
@@ -1474,7 +1474,7 @@
     },
     "one-piece-caja-24-sobres-op19|Japonés": {
       "handle": "one-piece-caja-24-sobres-op19",
-      "nombre": "One Piece | Caja 24 Sobres OP19",
+      "nombre": "One Piece Caja 24 Sobres OP19",
       "tipo": "Caja",
       "idioma": "Japonés",
       "estado": "AGOTADO",
@@ -1514,7 +1514,7 @@
     },
     "one-piece-bepo-p-019-cs-24-celebration-pack|?": {
       "handle": "one-piece-bepo-p-019-cs-24-celebration-pack",
-      "nombre": "One Piece | Bepo P-019 CS '24 Celebration Pack",
+      "nombre": "One Piece Bepo P-019 CS '24 Celebration Pack",
       "tipo": "Sobre",
       "idioma": "?",
       "estado": "DISPONIBLE",
@@ -1524,7 +1524,7 @@
     },
     "one-piece-crocodile-st03-003-cs-24-celebration-pack|?": {
       "handle": "one-piece-crocodile-st03-003-cs-24-celebration-pack",
-      "nombre": "One Piece | Crocodile ST03-003 CS '24 Celebration Pack",
+      "nombre": "One Piece Crocodile ST03-003 CS '24 Celebration Pack",
       "tipo": "Sobre",
       "idioma": "?",
       "estado": "DISPONIBLE",
@@ -1534,7 +1534,7 @@
     },
     "one-piece-fukurou-op03-088-cs-24-celebration-pack|?": {
       "handle": "one-piece-fukurou-op03-088-cs-24-celebration-pack",
-      "nombre": "One Piece | Fukurou OP03-088 CS '24 Celebration Pack",
+      "nombre": "One Piece Fukurou OP03-088 CS '24 Celebration Pack",
       "tipo": "Sobre",
       "idioma": "?",
       "estado": "DISPONIBLE",
@@ -1544,7 +1544,7 @@
     },
     "one-piece-monet-op05-036-cs-24-celebration-pack|?": {
       "handle": "one-piece-monet-op05-036-cs-24-celebration-pack",
-      "nombre": "One Piece | Monet OP05-036 CS '24 Celebration Pack",
+      "nombre": "One Piece Monet OP05-036 CS '24 Celebration Pack",
       "tipo": "Sobre",
       "idioma": "?",
       "estado": "DISPONIBLE",
@@ -1554,7 +1554,7 @@
     },
     "one-piece-kouzuki-momonosuke-op01-041-cs-24-celebration-pack|?": {
       "handle": "one-piece-kouzuki-momonosuke-op01-041-cs-24-celebration-pack",
-      "nombre": "One Piece | Kouzuki Momonosuke OP01-041 CS '24 Celebration Pack",
+      "nombre": "One Piece Kouzuki Momonosuke OP01-041 CS '24 Celebration Pack",
       "tipo": "Sobre",
       "idioma": "?",
       "estado": "DISPONIBLE",
