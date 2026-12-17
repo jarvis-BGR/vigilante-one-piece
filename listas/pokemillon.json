@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-17 09:16 UTC",
+  "actualizado": "2026-12-17 17:39 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -272,6 +272,26 @@
       "url": "https://pokemillon.com/products/caja-op-09",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/One_Piece_Caja_24_Sobres_OP-09_Emperors_in_the_New_World_Sin_Fondo_Pokemillon.png?v=1764623572"
     },
+    "one-piece-op18|Inglés": {
+      "handle": "one-piece-op18",
+      "nombre": "One Piece Caja 24 Sobres OP18 The Dominance of God",
+      "tipo": "Caja",
+      "idioma": "Inglés",
+      "estado": "DISPONIBLE",
+      "precio": "159.90",
+      "url": "https://pokemillon.com/products/one-piece-op18",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1796774866"
+    },
+    "one-piece-op18|Japonés": {
+      "handle": "one-piece-op18",
+      "nombre": "One Piece Caja 24 Sobres OP18 The Dominance of God",
+      "tipo": "Caja",
+      "idioma": "Japonés",
+      "estado": "AGOTADO",
+      "precio": "69.90",
+      "url": "https://pokemillon.com/products/one-piece-op18",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1796774866"
+    },
     "caja-op06|Inglés": {
       "handle": "caja-op06",
       "nombre": "One Piece | Caja 24 Sobres OP06 The Wings of the Capitan",
@@ -291,26 +311,6 @@
       "precio": "49.90",
       "url": "https://pokemillon.com/products/caja-op06",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/op06boen_box3dbis_20230118_1200x1200_c7bd5a24-1e2f-463a-8167-18449b2ce180.png?v=1754154738"
-    },
-    "one-piece-op18|Inglés": {
-      "handle": "one-piece-op18",
-      "nombre": "One Piece Caja 24 Sobres OP18 The Dominance of God",
-      "tipo": "Caja",
-      "idioma": "Inglés",
-      "estado": "DISPONIBLE",
-      "precio": "159.90",
-      "url": "https://pokemillon.com/products/one-piece-op18",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1796774866"
-    },
-    "one-piece-op18|Japonés": {
-      "handle": "one-piece-op18",
-      "nombre": "One Piece Caja 24 Sobres OP18 The Dominance of God",
-      "tipo": "Caja",
-      "idioma": "Japonés",
-      "estado": "DISPONIBLE",
-      "precio": "69.90",
-      "url": "https://pokemillon.com/products/one-piece-op18",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1796774866"
     },
     "op16-double-pack|?": {
       "handle": "op16-double-pack",
@@ -932,6 +932,26 @@
       "url": "https://pokemillon.com/products/one-piece-sobre-judge-pack-vol-3",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/780227.png?v=1784295332"
     },
+    "one-piece-sobres-op-05-awakening-of-the-new-era|Inglés": {
+      "handle": "one-piece-sobres-op-05-awakening-of-the-new-era",
+      "nombre": "One Piece | Sobre OP-05 Awakening of the New Era",
+      "tipo": "Sobre",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "19.90",
+      "url": "https://pokemillon.com/products/one-piece-sobres-op-05-awakening-of-the-new-era",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-17211303.png?v=1782470483"
+    },
+    "one-piece-sobres-op-05-awakening-of-the-new-era|Japonés": {
+      "handle": "one-piece-sobres-op-05-awakening-of-the-new-era",
+      "nombre": "One Piece | Sobre OP-05 Awakening of the New Era",
+      "tipo": "Sobre",
+      "idioma": "Japonés",
+      "estado": "PREVENTA",
+      "precio": "5.90",
+      "url": "https://pokemillon.com/products/one-piece-sobres-op-05-awakening-of-the-new-era",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-17211303.png?v=1782470483"
+    },
     "copia-one-piece-caja-24-sobres-op-07-ingles-2024|Inglés": {
       "handle": "copia-one-piece-caja-24-sobres-op-07-ingles-2024",
       "nombre": "One Piece | Double Pack Set DP-03 Inglés 2023",
@@ -971,26 +991,6 @@
       "precio": "0.99",
       "url": "https://pokemillon.com/products/one-piece-sobre-judge-pack-vol-6",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/808732_93fee6d1-a516-4c5d-8768-419a09b6124c.png?v=1782470599"
-    },
-    "one-piece-sobres-op-05-awakening-of-the-new-era|Inglés": {
-      "handle": "one-piece-sobres-op-05-awakening-of-the-new-era",
-      "nombre": "One Piece | Sobre OP-05 Awakening of the New Era",
-      "tipo": "Sobre",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "19.90",
-      "url": "https://pokemillon.com/products/one-piece-sobres-op-05-awakening-of-the-new-era",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-17211303.png?v=1782470483"
-    },
-    "one-piece-sobres-op-05-awakening-of-the-new-era|Japonés": {
-      "handle": "one-piece-sobres-op-05-awakening-of-the-new-era",
-      "nombre": "One Piece | Sobre OP-05 Awakening of the New Era",
-      "tipo": "Sobre",
-      "idioma": "Japonés",
-      "estado": "PREVENTA",
-      "precio": "5.90",
-      "url": "https://pokemillon.com/products/one-piece-sobres-op-05-awakening-of-the-new-era",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-17211303.png?v=1782470483"
     },
     "sobre-op11-a-fist-of-divine-speed-release-event-pack-one-piece|Japonés": {
       "handle": "sobre-op11-a-fist-of-divine-speed-release-event-pack-one-piece",
