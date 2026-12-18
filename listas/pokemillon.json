@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-18 11:59 UTC",
+  "actualizado": "2026-12-18 17:37 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -327,7 +327,7 @@
       "nombre": "One Piece Caja 24 Sobres Memorial Collection EB04 Egghead Crisis",
       "tipo": "Caja",
       "idioma": "Japonés",
-      "estado": "DISPONIBLE",
+      "estado": "AGOTADO",
       "precio": "119.90",
       "url": "https://pokemillon.com/products/one-piece-memorial-collection-eb-04",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/EB-04__Mejor_Carta_Pokemillon.png?v=1771254267"
@@ -472,16 +472,6 @@
       "url": "https://pokemillon.com/products/one-piece-sobre-op16",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/one-piece-card-game-booster-pack-the-moment-of-decisive-battle-o-922951.4.webp?v=1779925435"
     },
-    "one-piece-double-pack-set-vol-5-ingles-2023|Inglés": {
-      "handle": "one-piece-double-pack-set-vol-5-ingles-2023",
-      "nombre": "One Piece | Double Pack Set DP-05 OP-08 Two Legends Inglés 2024",
-      "tipo": "Double Pack",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "11.90",
-      "url": "https://pokemillon.com/products/one-piece-double-pack-set-vol-5-ingles-2023",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2024-09-01_185919.png?v=1754154896"
-    },
     "one-piece-double-pack-dp-13-op18-the-dominance-of-god|Inglés": {
       "handle": "one-piece-double-pack-dp-13-op18-the-dominance-of-god",
       "nombre": "One Piece Double Pack [DP13] OP18 The Dominance of God",
@@ -491,6 +481,16 @@
       "precio": "32.90",
       "url": "https://pokemillon.com/products/one-piece-double-pack-dp-13-op18-the-dominance-of-god",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-25174350.png?v=1793233144"
+    },
+    "one-piece-double-pack-set-vol-5-ingles-2023|Inglés": {
+      "handle": "one-piece-double-pack-set-vol-5-ingles-2023",
+      "nombre": "One Piece | Double Pack Set DP-05 OP-08 Two Legends Inglés 2024",
+      "tipo": "Double Pack",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "11.90",
+      "url": "https://pokemillon.com/products/one-piece-double-pack-set-vol-5-ingles-2023",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2024-09-01_185919.png?v=1754154896"
     },
     "op18-sobre|Inglés": {
       "handle": "op18-sobre",
@@ -552,6 +552,26 @@
       "url": "https://pokemillon.com/products/one-piece-op14-the-azure-seas-seven-dash-pack",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/867188.png?v=1779283831"
     },
+    "one-piece-sobre-eb03|Inglés": {
+      "handle": "one-piece-sobre-eb03",
+      "nombre": "One Piece Sobre EB03 Memorial Collection - Heroines Edition",
+      "tipo": "Sobre",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "13.87",
+      "url": "https://pokemillon.com/products/one-piece-sobre-eb03",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/IMG_6440.webp?v=1771254587"
+    },
+    "one-piece-sobre-eb03|Japonés": {
+      "handle": "one-piece-sobre-eb03",
+      "nombre": "One Piece Sobre EB03 Memorial Collection - Heroines Edition",
+      "tipo": "Sobre",
+      "idioma": "Japonés",
+      "estado": "DISPONIBLE",
+      "precio": "6.90",
+      "url": "https://pokemillon.com/products/one-piece-sobre-eb03",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/IMG_6440.webp?v=1771254587"
+    },
     "one-piece-dp-09-the-azure-seas-seven-op-14|Inglés": {
       "handle": "one-piece-dp-09-the-azure-seas-seven-op-14",
       "nombre": "One Piece DP09 The Azure Sea's Seven OP14",
@@ -581,26 +601,6 @@
       "precio": "102.90",
       "url": "https://pokemillon.com/products/one-piece-eb-05",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/EB05.png?v=1796247436"
-    },
-    "one-piece-sobre-eb03|Inglés": {
-      "handle": "one-piece-sobre-eb03",
-      "nombre": "One Piece Sobre EB03 Memorial Collection - Heroines Edition",
-      "tipo": "Sobre",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "13.87",
-      "url": "https://pokemillon.com/products/one-piece-sobre-eb03",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/IMG_6440.webp?v=1771254587"
-    },
-    "one-piece-sobre-eb03|Japonés": {
-      "handle": "one-piece-sobre-eb03",
-      "nombre": "One Piece Sobre EB03 Memorial Collection - Heroines Edition",
-      "tipo": "Sobre",
-      "idioma": "Japonés",
-      "estado": "DISPONIBLE",
-      "precio": "6.90",
-      "url": "https://pokemillon.com/products/one-piece-sobre-eb03",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/IMG_6440.webp?v=1771254587"
     },
     "one-piece-sobre-op15-adventure-on-kami-s-island|Inglés": {
       "handle": "one-piece-sobre-op15-adventure-on-kami-s-island",
@@ -952,16 +952,6 @@
       "url": "https://pokemillon.com/products/one-piece-sobres-op-05-awakening-of-the-new-era",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-05-17211303.png?v=1782470483"
     },
-    "copia-one-piece-caja-24-sobres-op-07-ingles-2024|Inglés": {
-      "handle": "copia-one-piece-caja-24-sobres-op-07-ingles-2024",
-      "nombre": "One Piece | Double Pack Set DP-03 Inglés 2023",
-      "tipo": "Double Pack",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "14.90",
-      "url": "https://pokemillon.com/products/copia-one-piece-caja-24-sobres-op-07-ingles-2024",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_14033_97d4537667bb9207da54ec63dd9a79e8_1.png?v=1754154545"
-    },
     "one-piece-booster-box-30-sobres-de-one-piece-by-netflix|Inglés": {
       "handle": "one-piece-booster-box-30-sobres-de-one-piece-by-netflix",
       "nombre": "One Piece | Booster Box 30 Sobres de One Piece by Netflix",
@@ -971,6 +961,16 @@
       "precio": "29.90",
       "url": "https://pokemillon.com/products/one-piece-booster-box-30-sobres-de-one-piece-by-netflix",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/one-piece-booster-box-30-sobres-de-one-piece-by-netflix.png?v=1788134767"
+    },
+    "copia-one-piece-caja-24-sobres-op-07-ingles-2024|Inglés": {
+      "handle": "copia-one-piece-caja-24-sobres-op-07-ingles-2024",
+      "nombre": "One Piece | Double Pack Set DP-03 Inglés 2023",
+      "tipo": "Double Pack",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "14.90",
+      "url": "https://pokemillon.com/products/copia-one-piece-caja-24-sobres-op-07-ingles-2024",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_14033_97d4537667bb9207da54ec63dd9a79e8_1.png?v=1754154545"
     },
     "one-piece-sobre-judge-pack-vol-6|Inglés": {
       "handle": "one-piece-sobre-judge-pack-vol-6",
