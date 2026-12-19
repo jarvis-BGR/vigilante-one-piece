@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-19 11:30 UTC",
+  "actualizado": "2026-12-19 16:32 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -312,16 +312,6 @@
       "url": "https://pokemillon.com/products/caja-op06",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/op06boen_box3dbis_20230118_1200x1200_c7bd5a24-1e2f-463a-8167-18449b2ce180.png?v=1754154738"
     },
-    "op16-double-pack|?": {
-      "handle": "op16-double-pack",
-      "nombre": "One Piece Double Pack Set DP-11  The Time of the Battle OP16",
-      "tipo": "Double Pack",
-      "idioma": "?",
-      "estado": "AGOTADO",
-      "precio": "23.90",
-      "url": "https://pokemillon.com/products/op16-double-pack",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-06-06011017.png?v=1780701990"
-    },
     "one-piece-memorial-collection-eb-04|Japonés": {
       "handle": "one-piece-memorial-collection-eb-04",
       "nombre": "One Piece Caja 24 Sobres Memorial Collection EB04 Egghead Crisis",
@@ -331,6 +321,16 @@
       "precio": "119.90",
       "url": "https://pokemillon.com/products/one-piece-memorial-collection-eb-04",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/EB-04__Mejor_Carta_Pokemillon.png?v=1771254267"
+    },
+    "op16-double-pack|?": {
+      "handle": "op16-double-pack",
+      "nombre": "One Piece Double Pack Set DP-11  The Time of the Battle OP16",
+      "tipo": "Double Pack",
+      "idioma": "?",
+      "estado": "AGOTADO",
+      "precio": "23.90",
+      "url": "https://pokemillon.com/products/op16-double-pack",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-06-06011017.png?v=1780701990"
     },
     "caja-24-sobres-awakening-of-the-new-era|Inglés": {
       "handle": "caja-24-sobres-awakening-of-the-new-era",
@@ -512,6 +512,26 @@
       "url": "https://pokemillon.com/products/op18-sobre",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
     },
+    "one-piece-sobre-eb03|Inglés": {
+      "handle": "one-piece-sobre-eb03",
+      "nombre": "One Piece Sobre EB03 Memorial Collection - Heroines Edition",
+      "tipo": "Sobre",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "13.87",
+      "url": "https://pokemillon.com/products/one-piece-sobre-eb03",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/IMG_6440.webp?v=1771254587"
+    },
+    "one-piece-sobre-eb03|Japonés": {
+      "handle": "one-piece-sobre-eb03",
+      "nombre": "One Piece Sobre EB03 Memorial Collection - Heroines Edition",
+      "tipo": "Sobre",
+      "idioma": "Japonés",
+      "estado": "DISPONIBLE",
+      "precio": "6.90",
+      "url": "https://pokemillon.com/products/one-piece-sobre-eb03",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/IMG_6440.webp?v=1771254587"
+    },
     "event-pack-vol-4|Japonés": {
       "handle": "event-pack-vol-4",
       "nombre": "One Piece Sobre Event Pack Vol. 4",
@@ -551,26 +571,6 @@
       "precio": "0.90",
       "url": "https://pokemillon.com/products/one-piece-op14-the-azure-seas-seven-dash-pack",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/867188.png?v=1779283831"
-    },
-    "one-piece-sobre-eb03|Inglés": {
-      "handle": "one-piece-sobre-eb03",
-      "nombre": "One Piece Sobre EB03 Memorial Collection - Heroines Edition",
-      "tipo": "Sobre",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "13.87",
-      "url": "https://pokemillon.com/products/one-piece-sobre-eb03",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/IMG_6440.webp?v=1771254587"
-    },
-    "one-piece-sobre-eb03|Japonés": {
-      "handle": "one-piece-sobre-eb03",
-      "nombre": "One Piece Sobre EB03 Memorial Collection - Heroines Edition",
-      "tipo": "Sobre",
-      "idioma": "Japonés",
-      "estado": "DISPONIBLE",
-      "precio": "6.90",
-      "url": "https://pokemillon.com/products/one-piece-sobre-eb03",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/IMG_6440.webp?v=1771254587"
     },
     "one-piece-dp-09-the-azure-seas-seven-op-14|Inglés": {
       "handle": "one-piece-dp-09-the-azure-seas-seven-op-14",
