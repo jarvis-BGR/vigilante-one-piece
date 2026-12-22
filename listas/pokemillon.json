@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-22 05:37 UTC",
+  "actualizado": "2026-12-22 13:30 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -452,6 +452,26 @@
       "url": "https://pokemillon.com/products/one-piece-caja-24-sobres-paramount-war-op-02",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/products/One-Piece-OP-02-Paramount-War-Jokers-Lair.webp?v=1753228556"
     },
+    "op18-sobre|Inglés": {
+      "handle": "op18-sobre",
+      "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
+      "tipo": "Sobre",
+      "idioma": "Inglés",
+      "estado": "DISPONIBLE",
+      "precio": "6.69",
+      "url": "https://pokemillon.com/products/op18-sobre",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
+    },
+    "op18-sobre|Japonés": {
+      "handle": "op18-sobre",
+      "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
+      "tipo": "Sobre",
+      "idioma": "Japonés",
+      "estado": "AGOTADO",
+      "precio": "4.16",
+      "url": "https://pokemillon.com/products/op18-sobre",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
+    },
     "one-piece-sobre-op16|Inglés": {
       "handle": "one-piece-sobre-op16",
       "nombre": "One Piece | Sobre OP16 The Time of the Battle",
@@ -492,26 +512,6 @@
       "url": "https://pokemillon.com/products/one-piece-double-pack-set-vol-5-ingles-2023",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2024-09-01_185919.png?v=1754154896"
     },
-    "op18-sobre|Inglés": {
-      "handle": "op18-sobre",
-      "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
-      "tipo": "Sobre",
-      "idioma": "Inglés",
-      "estado": "DISPONIBLE",
-      "precio": "6.69",
-      "url": "https://pokemillon.com/products/op18-sobre",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
-    },
-    "op18-sobre|Japonés": {
-      "handle": "op18-sobre",
-      "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
-      "tipo": "Sobre",
-      "idioma": "Japonés",
-      "estado": "AGOTADO",
-      "precio": "4.16",
-      "url": "https://pokemillon.com/products/op18-sobre",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
-    },
     "one-piece-sobre-eb03|Inglés": {
       "handle": "one-piece-sobre-eb03",
       "nombre": "One Piece Sobre EB03 Memorial Collection - Heroines Edition",
@@ -531,6 +531,26 @@
       "precio": "6.90",
       "url": "https://pokemillon.com/products/one-piece-sobre-eb03",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/IMG_6440.webp?v=1771254587"
+    },
+    "one-piece-eb-05|Inglés": {
+      "handle": "one-piece-eb-05",
+      "nombre": "One Piece | Caja 24 Sobres EB05 Heroines Edition Vol 2",
+      "tipo": "Caja",
+      "idioma": "Inglés",
+      "estado": "DISPONIBLE",
+      "precio": "289.00",
+      "url": "https://pokemillon.com/products/one-piece-eb-05",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/EB05.png?v=1796247436"
+    },
+    "one-piece-eb-05|Japonés": {
+      "handle": "one-piece-eb-05",
+      "nombre": "One Piece | Caja 24 Sobres EB05 Heroines Edition Vol 2",
+      "tipo": "Caja",
+      "idioma": "Japonés",
+      "estado": "AGOTADO",
+      "precio": "102.90",
+      "url": "https://pokemillon.com/products/one-piece-eb-05",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/EB05.png?v=1796247436"
     },
     "event-pack-vol-4|Japonés": {
       "handle": "event-pack-vol-4",
@@ -571,26 +591,6 @@
       "precio": "0.90",
       "url": "https://pokemillon.com/products/one-piece-op14-the-azure-seas-seven-dash-pack",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/867188.png?v=1779283831"
-    },
-    "one-piece-eb-05|Inglés": {
-      "handle": "one-piece-eb-05",
-      "nombre": "One Piece | Caja 24 Sobres EB05 Heroines Edition Vol 2",
-      "tipo": "Caja",
-      "idioma": "Inglés",
-      "estado": "DISPONIBLE",
-      "precio": "289.00",
-      "url": "https://pokemillon.com/products/one-piece-eb-05",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/EB05.png?v=1796247436"
-    },
-    "one-piece-eb-05|Japonés": {
-      "handle": "one-piece-eb-05",
-      "nombre": "One Piece | Caja 24 Sobres EB05 Heroines Edition Vol 2",
-      "tipo": "Caja",
-      "idioma": "Japonés",
-      "estado": "AGOTADO",
-      "precio": "102.90",
-      "url": "https://pokemillon.com/products/one-piece-eb-05",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/EB05.png?v=1796247436"
     },
     "one-piece-dp-09-the-azure-seas-seven-op-14|Inglés": {
       "handle": "one-piece-dp-09-the-azure-seas-seven-op-14",
@@ -842,26 +842,6 @@
       "url": "https://pokemillon.com/products/caja-24-sobres-eb01",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Eb-01__Mejor_Carta_Pokemillon.png?v=1767917451"
     },
-    "one-piece-sobre-judge-pack-vol-7|Inglés": {
-      "handle": "one-piece-sobre-judge-pack-vol-7",
-      "nombre": "One Piece Sobre Judge Pack Vol. 7",
-      "tipo": "Sobre",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "6.99",
-      "url": "https://pokemillon.com/products/one-piece-sobre-judge-pack-vol-7",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/870124.png?v=1779888510"
-    },
-    "one-piece-sobre-judge-pack-vol-7|Japonés": {
-      "handle": "one-piece-sobre-judge-pack-vol-7",
-      "nombre": "One Piece Sobre Judge Pack Vol. 7",
-      "tipo": "Sobre",
-      "idioma": "Japonés",
-      "estado": "AGOTADO",
-      "precio": "0.99",
-      "url": "https://pokemillon.com/products/one-piece-sobre-judge-pack-vol-7",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/870124.png?v=1779888510"
-    },
     "one-piece-sobre-op-01|Inglés": {
       "handle": "one-piece-sobre-op-01",
       "nombre": "One Piece Sobres Romance Dawn OP-01",
@@ -891,6 +871,26 @@
       "precio": "4.90",
       "url": "https://pokemillon.com/products/one-piece-sobre-op-01",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-11-04190007.png?v=1796247575"
+    },
+    "one-piece-sobre-judge-pack-vol-7|Inglés": {
+      "handle": "one-piece-sobre-judge-pack-vol-7",
+      "nombre": "One Piece Sobre Judge Pack Vol. 7",
+      "tipo": "Sobre",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "6.99",
+      "url": "https://pokemillon.com/products/one-piece-sobre-judge-pack-vol-7",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/870124.png?v=1779888510"
+    },
+    "one-piece-sobre-judge-pack-vol-7|Japonés": {
+      "handle": "one-piece-sobre-judge-pack-vol-7",
+      "nombre": "One Piece Sobre Judge Pack Vol. 7",
+      "tipo": "Sobre",
+      "idioma": "Japonés",
+      "estado": "AGOTADO",
+      "precio": "0.99",
+      "url": "https://pokemillon.com/products/one-piece-sobre-judge-pack-vol-7",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/870124.png?v=1779888510"
     },
     "one-piece-sobre-st-15-st-20-release-event-pack|Inglés": {
       "handle": "one-piece-sobre-st-15-st-20-release-event-pack",
