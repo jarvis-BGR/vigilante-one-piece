@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-23 09:34 UTC",
+  "actualizado": "2026-12-23 18:40 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -162,6 +162,26 @@
       "url": "https://pokemillon.com/products/op-16-the-time-of-the-battle",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/op16-booster-box.png?v=1781758200"
     },
+    "caja-op17|Inglés": {
+      "handle": "caja-op17",
+      "nombre": "One Piece Caja 24 Sobres OP17 The World's Strongest Warriors",
+      "tipo": "Caja",
+      "idioma": "Inglés",
+      "estado": "DISPONIBLE",
+      "precio": "219.00",
+      "url": "https://pokemillon.com/products/caja-op17",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/rn-image_picker_lib_temp_bfeb4abb-ae08-43be-ac20-7c39c658b750.jpg?v=1787158517"
+    },
+    "caja-op17|Japonés": {
+      "handle": "caja-op17",
+      "nombre": "One Piece Caja 24 Sobres OP17 The World's Strongest Warriors",
+      "tipo": "Caja",
+      "idioma": "Japonés",
+      "estado": "DISPONIBLE",
+      "precio": "99.95",
+      "url": "https://pokemillon.com/products/caja-op17",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/rn-image_picker_lib_temp_bfeb4abb-ae08-43be-ac20-7c39c658b750.jpg?v=1787158517"
+    },
     "sobre-op17|Inglés": {
       "handle": "sobre-op17",
       "nombre": "One Piece Sobre OP17 The World's Strongest Warriors",
@@ -201,26 +221,6 @@
       "precio": "119.99",
       "url": "https://pokemillon.com/products/caja-op-12",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Op-12_Mejor_Carta_Pokemillon.png?v=1767916502"
-    },
-    "caja-op17|Inglés": {
-      "handle": "caja-op17",
-      "nombre": "One Piece Caja 24 Sobres OP17 The World's Strongest Warriors",
-      "tipo": "Caja",
-      "idioma": "Inglés",
-      "estado": "DISPONIBLE",
-      "precio": "219.00",
-      "url": "https://pokemillon.com/products/caja-op17",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/rn-image_picker_lib_temp_bfeb4abb-ae08-43be-ac20-7c39c658b750.jpg?v=1787158517"
-    },
-    "caja-op17|Japonés": {
-      "handle": "caja-op17",
-      "nombre": "One Piece Caja 24 Sobres OP17 The World's Strongest Warriors",
-      "tipo": "Caja",
-      "idioma": "Japonés",
-      "estado": "DISPONIBLE",
-      "precio": "99.95",
-      "url": "https://pokemillon.com/products/caja-op17",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/rn-image_picker_lib_temp_bfeb4abb-ae08-43be-ac20-7c39c658b750.jpg?v=1787158517"
     },
     "caja-op-01|Inglés": {
       "handle": "caja-op-01",
@@ -412,6 +412,26 @@
       "url": "https://pokemillon.com/products/one-piece-sobre-op13",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/51jRJAPOQqL._AC_UF894_1000_QL80.jpg?v=1797892096"
     },
+    "op18-sobre|Inglés": {
+      "handle": "op18-sobre",
+      "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
+      "tipo": "Sobre",
+      "idioma": "Inglés",
+      "estado": "DISPONIBLE",
+      "precio": "6.69",
+      "url": "https://pokemillon.com/products/op18-sobre",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
+    },
+    "op18-sobre|Japonés": {
+      "handle": "op18-sobre",
+      "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
+      "tipo": "Sobre",
+      "idioma": "Japonés",
+      "estado": "DISPONIBLE",
+      "precio": "3.69",
+      "url": "https://pokemillon.com/products/op18-sobre",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
+    },
     "one-piece-caja-24-sobres-kingdoms-of-intrigue|Inglés": {
       "handle": "one-piece-caja-24-sobres-kingdoms-of-intrigue",
       "nombre": "One Piece | Caja 24 Sobres OP-04 Kingdoms Of Intrigue",
@@ -452,26 +472,6 @@
       "url": "https://pokemillon.com/products/one-piece-caja-24-sobres-paramount-war-op-02",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/products/One-Piece-OP-02-Paramount-War-Jokers-Lair.webp?v=1753228556"
     },
-    "op18-sobre|Inglés": {
-      "handle": "op18-sobre",
-      "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
-      "tipo": "Sobre",
-      "idioma": "Inglés",
-      "estado": "DISPONIBLE",
-      "precio": "6.69",
-      "url": "https://pokemillon.com/products/op18-sobre",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
-    },
-    "op18-sobre|Japonés": {
-      "handle": "op18-sobre",
-      "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
-      "tipo": "Sobre",
-      "idioma": "Japonés",
-      "estado": "DISPONIBLE",
-      "precio": "3.69",
-      "url": "https://pokemillon.com/products/op18-sobre",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
-    },
     "one-piece-sobre-op16|Inglés": {
       "handle": "one-piece-sobre-op16",
       "nombre": "One Piece | Sobre OP16 The Time of the Battle",
@@ -498,7 +498,7 @@
       "tipo": "Double Pack",
       "idioma": "Inglés",
       "estado": "DISPONIBLE",
-      "precio": "32.90",
+      "precio": "16.90",
       "url": "https://pokemillon.com/products/one-piece-double-pack-dp-13-op18-the-dominance-of-god",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-25174350.png?v=1793233144"
     },
@@ -1408,7 +1408,7 @@
       "tipo": "Caja",
       "idioma": "?",
       "estado": "PREVENTA",
-      "precio": "44.99",
+      "precio": "41.99",
       "url": "https://pokemillon.com/products/one-piece",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-12-01005839.png?v=1796128688"
     },
