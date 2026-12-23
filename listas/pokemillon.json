@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-22 20:40 UTC",
+  "actualizado": "2026-12-23 01:02 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -467,8 +467,8 @@
       "nombre": "One Piece | Sobre OP18 The Dominance of God OP-18",
       "tipo": "Sobre",
       "idioma": "Japonés",
-      "estado": "AGOTADO",
-      "precio": "4.16",
+      "estado": "DISPONIBLE",
+      "precio": "3.69",
       "url": "https://pokemillon.com/products/op18-sobre",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
     },
@@ -1407,7 +1407,7 @@
       "nombre": "One Piece Caja 50 Sobres One Piece: The Great Age of Pirates",
       "tipo": "Caja",
       "idioma": "?",
-      "estado": "AGOTADO",
+      "estado": "PREVENTA",
       "precio": "44.99",
       "url": "https://pokemillon.com/products/one-piece",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-12-01005839.png?v=1796128688"
