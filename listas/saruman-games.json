@@ -1,6 +1,6 @@
 {
   "tienda": "Saruman Games",
-  "actualizado": "2026-12-26 00:54 UTC",
+  "actualizado": "2026-12-26 09:26 UTC",
   "items": {
     "one-piece-tcg-eb-05-case-sellada-de-12-cajas|?": {
       "handle": "one-piece-tcg-eb-05-case-sellada-de-12-cajas",
@@ -21,16 +21,6 @@
       "precio": "125.00",
       "url": "https://sarumangames.es/products/caja-op18-max-12-por-persona",
       "img": "https://cdn.shopify.com/s/files/1/0875/9682/6943/files/15465137111419-01-black_78b186c7-3370-4fc9-8bda-690a3b582c24.png?v=1794684543"
-    },
-    "one-piece-tcg-op-18-case-sellada-de-12-cajas|?": {
-      "handle": "one-piece-tcg-op-18-case-sellada-de-12-cajas",
-      "nombre": "One Piece Tcg OP-18 Case sellada de 12 cajas",
-      "tipo": "Caja",
-      "idioma": "?",
-      "estado": "AGOTADO",
-      "precio": "1300.00",
-      "url": "https://sarumangames.es/products/one-piece-tcg-op-18-case-sellada-de-12-cajas",
-      "img": "https://cdn.shopify.com/s/files/1/0875/9682/6943/files/op18.png?v=1798026555"
     },
     "one-piece-tcg-sobre-eb-03-heroines|?": {
       "handle": "one-piece-tcg-sobre-eb-03-heroines",
