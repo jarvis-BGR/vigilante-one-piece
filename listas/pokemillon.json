@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-26 09:26 UTC",
+  "actualizado": "2026-12-26 17:19 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -142,26 +142,6 @@
       "url": "https://pokemillon.com/products/caja-op-14-the-azure-sea-seven",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-14_Mejor_Carta_Pokemillon.png?v=1771337446"
     },
-    "op-16-the-time-of-the-battle|Inglés": {
-      "handle": "op-16-the-time-of-the-battle",
-      "nombre": "One Piece Caja 24 Sobres OP16 The Time of the Battle",
-      "tipo": "Caja",
-      "idioma": "Inglés",
-      "estado": "DISPONIBLE",
-      "precio": "199.90",
-      "url": "https://pokemillon.com/products/op-16-the-time-of-the-battle",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/op16-booster-box.png?v=1781758200"
-    },
-    "op-16-the-time-of-the-battle|Japonés": {
-      "handle": "op-16-the-time-of-the-battle",
-      "nombre": "One Piece Caja 24 Sobres OP16 The Time of the Battle",
-      "tipo": "Caja",
-      "idioma": "Japonés",
-      "estado": "DISPONIBLE",
-      "precio": "99.90",
-      "url": "https://pokemillon.com/products/op-16-the-time-of-the-battle",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/op16-booster-box.png?v=1781758200"
-    },
     "caja-op17|Inglés": {
       "handle": "caja-op17",
       "nombre": "One Piece Caja 24 Sobres OP17 The World's Strongest Warriors",
@@ -181,6 +161,26 @@
       "precio": "99.95",
       "url": "https://pokemillon.com/products/caja-op17",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/rn-image_picker_lib_temp_bfeb4abb-ae08-43be-ac20-7c39c658b750.jpg?v=1787158517"
+    },
+    "op-16-the-time-of-the-battle|Inglés": {
+      "handle": "op-16-the-time-of-the-battle",
+      "nombre": "One Piece Caja 24 Sobres OP16 The Time of the Battle",
+      "tipo": "Caja",
+      "idioma": "Inglés",
+      "estado": "DISPONIBLE",
+      "precio": "199.90",
+      "url": "https://pokemillon.com/products/op-16-the-time-of-the-battle",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/op16-booster-box.png?v=1781758200"
+    },
+    "op-16-the-time-of-the-battle|Japonés": {
+      "handle": "op-16-the-time-of-the-battle",
+      "nombre": "One Piece Caja 24 Sobres OP16 The Time of the Battle",
+      "tipo": "Caja",
+      "idioma": "Japonés",
+      "estado": "DISPONIBLE",
+      "precio": "99.90",
+      "url": "https://pokemillon.com/products/op-16-the-time-of-the-battle",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/op16-booster-box.png?v=1781758200"
     },
     "sobre-op17|Inglés": {
       "handle": "sobre-op17",
@@ -372,26 +372,6 @@
       "url": "https://pokemillon.com/products/one-piece-sobre-welcome-pack-vol1",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/804766.png?v=1782469968"
     },
-    "one-piece-dp12|Inglés": {
-      "handle": "one-piece-dp12",
-      "nombre": "OP17 One Piece DP12 The World's Strongest Warriors OP17",
-      "tipo": "Double Pack",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "39.90",
-      "url": "https://pokemillon.com/products/one-piece-dp12",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/op17-one-piece-dp12-the-worlds-strongest-warriors-op17.jpg?v=1788134309"
-    },
-    "one-piece-dp12|?": {
-      "handle": "one-piece-dp12",
-      "nombre": "OP17 One Piece DP12 The World's Strongest Warriors OP17",
-      "tipo": "Double Pack",
-      "idioma": "?",
-      "estado": "AGOTADO",
-      "precio": "19.90",
-      "url": "https://pokemillon.com/products/one-piece-dp12",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/op17-one-piece-dp12-the-worlds-strongest-warriors-op17.jpg?v=1788134309"
-    },
     "op18-sobre|Inglés": {
       "handle": "op18-sobre",
       "nombre": "One Piece Sobre OP18 The Dominance of God OP-18",
@@ -412,6 +392,26 @@
       "url": "https://pokemillon.com/products/op18-sobre",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_item01.webp?v=1796735581"
     },
+    "one-piece-dp12|Inglés": {
+      "handle": "one-piece-dp12",
+      "nombre": "OP17 One Piece DP12 The World's Strongest Warriors OP17",
+      "tipo": "Double Pack",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "39.90",
+      "url": "https://pokemillon.com/products/one-piece-dp12",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/op17-one-piece-dp12-the-worlds-strongest-warriors-op17.jpg?v=1788134309"
+    },
+    "one-piece-dp12|?": {
+      "handle": "one-piece-dp12",
+      "nombre": "OP17 One Piece DP12 The World's Strongest Warriors OP17",
+      "tipo": "Double Pack",
+      "idioma": "?",
+      "estado": "AGOTADO",
+      "precio": "19.90",
+      "url": "https://pokemillon.com/products/one-piece-dp12",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/op17-one-piece-dp12-the-worlds-strongest-warriors-op17.jpg?v=1788134309"
+    },
     "one-piece-sobre-op13|Inglés": {
       "handle": "one-piece-sobre-op13",
       "nombre": "One Piece Sobre OP13 Carrying On His Will",
@@ -431,6 +431,16 @@
       "precio": "7.99",
       "url": "https://pokemillon.com/products/one-piece-sobre-op13",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/51jRJAPOQqL._AC_UF894_1000_QL80.jpg?v=1797892096"
+    },
+    "one-piece-double-pack-dp-13-op18-the-dominance-of-god|Inglés": {
+      "handle": "one-piece-double-pack-dp-13-op18-the-dominance-of-god",
+      "nombre": "One Piece Double Pack [DP13] OP18 The Dominance of God",
+      "tipo": "Double Pack",
+      "idioma": "Inglés",
+      "estado": "AGOTADO",
+      "precio": "16.90",
+      "url": "https://pokemillon.com/products/one-piece-double-pack-dp-13-op18-the-dominance-of-god",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-25174350.png?v=1793233144"
     },
     "one-piece-caja-24-sobres-kingdoms-of-intrigue|Inglés": {
       "handle": "one-piece-caja-24-sobres-kingdoms-of-intrigue",
@@ -471,16 +481,6 @@
       "precio": "129.90",
       "url": "https://pokemillon.com/products/one-piece-caja-24-sobres-paramount-war-op-02",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/products/One-Piece-OP-02-Paramount-War-Jokers-Lair.webp?v=1753228556"
-    },
-    "one-piece-double-pack-dp-13-op18-the-dominance-of-god|Inglés": {
-      "handle": "one-piece-double-pack-dp-13-op18-the-dominance-of-god",
-      "nombre": "One Piece Double Pack [DP13] OP18 The Dominance of God",
-      "tipo": "Double Pack",
-      "idioma": "Inglés",
-      "estado": "AGOTADO",
-      "precio": "16.90",
-      "url": "https://pokemillon.com/products/one-piece-double-pack-dp-13-op18-the-dominance-of-god",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-10-25174350.png?v=1793233144"
     },
     "one-piece-sobre-op16|Inglés": {
       "handle": "one-piece-sobre-op16",
@@ -1182,6 +1182,16 @@
       "url": "https://pokemillon.com/products/one-piece-1st-anniversary-set-box-japones-2023",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/722832.png?v=1740519965"
     },
+    "one-piece|?": {
+      "handle": "one-piece",
+      "nombre": "One Piece Caja 50 Sobres One Piece: The Great Age of Pirates",
+      "tipo": "Caja",
+      "idioma": "?",
+      "estado": "PREVENTA",
+      "precio": "41.99",
+      "url": "https://pokemillon.com/products/one-piece",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-12-01005839.png?v=1796128688"
+    },
     "one-piece-come-on-well-fight-you-op09-020-premium-booster-best-vol-2|?": {
       "handle": "one-piece-come-on-well-fight-you-op09-020-premium-booster-best-vol-2",
       "nombre": "One Piece Come On!! We'll Fight You!! OP09-020 Premium Booster: Best Vol.2",
@@ -1401,16 +1411,6 @@
       "precio": "5990.00",
       "url": "https://pokemillon.com/products/starter-deck-super-prerelease",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/411372_in_1000x1000_6d24d6b7-92af-4003-ac60-117abb5b593a.jpg?v=1797640361"
-    },
-    "one-piece|?": {
-      "handle": "one-piece",
-      "nombre": "One Piece Caja 50 Sobres One Piece: The Great Age of Pirates",
-      "tipo": "Caja",
-      "idioma": "?",
-      "estado": "PREVENTA",
-      "precio": "41.99",
-      "url": "https://pokemillon.com/products/one-piece",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-12-01005839.png?v=1796128688"
     },
     "one-piece-caja-12-sobres-peb-01|Inglés": {
       "handle": "one-piece-caja-12-sobres-peb-01",
