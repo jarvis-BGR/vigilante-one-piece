@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-27 12:41 UTC",
+  "actualizado": "2026-12-27 19:26 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -101,6 +101,26 @@
       "precio": "124.90",
       "url": "https://pokemillon.com/products/caja-memorial-eb-03",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/EB-03__Mejor_Carta_Pokemillon.png?v=1771254587"
+    },
+    "one-piece-caja-24-op-13|Inglés": {
+      "handle": "one-piece-caja-24-op-13",
+      "nombre": "One Piece Caja 24 Sobres OP13 Carrying On His Will OP-13",
+      "tipo": "Caja",
+      "idioma": "Inglés",
+      "estado": "DISPONIBLE",
+      "precio": "399.90",
+      "url": "https://pokemillon.com/products/one-piece-caja-24-op-13",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-13_Mejor_Carta_Pokemillon.png?v=1798390772"
+    },
+    "one-piece-caja-24-op-13|Japonés": {
+      "handle": "one-piece-caja-24-op-13",
+      "nombre": "One Piece Caja 24 Sobres OP13 Carrying On His Will OP-13",
+      "tipo": "Caja",
+      "idioma": "Japonés",
+      "estado": "AGOTADO",
+      "precio": "156.90",
+      "url": "https://pokemillon.com/products/one-piece-caja-24-op-13",
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/OP-13_Mejor_Carta_Pokemillon.png?v=1798390772"
     },
     "caja-op10|Inglés": {
       "handle": "caja-op10",
@@ -1187,7 +1207,7 @@
       "nombre": "One Piece Caja 50 Sobres One Piece: The Great Age of Pirates",
       "tipo": "Caja",
       "idioma": "?",
-      "estado": "PREVENTA",
+      "estado": "DISPONIBLE",
       "precio": "41.99",
       "url": "https://pokemillon.com/products/one-piece",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-12-01005839.png?v=1796128688"
