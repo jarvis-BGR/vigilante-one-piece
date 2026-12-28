@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-28 00:34 UTC",
+  "actualizado": "2026-12-28 10:52 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -504,23 +504,23 @@
     },
     "one-piece-sobre-op16|Inglés": {
       "handle": "one-piece-sobre-op16",
-      "nombre": "One Piece | Sobre OP16 The Time of the Battle",
+      "nombre": "One Piece Sobre OP16 The Time of the Battle",
       "tipo": "Sobre",
       "idioma": "Inglés",
-      "estado": "AGOTADO",
+      "estado": "DISPONIBLE",
       "precio": "10.90",
       "url": "https://pokemillon.com/products/one-piece-sobre-op16",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/one-piece-card-game-booster-pack-the-moment-of-decisive-battle-o-922951.4.webp?v=1779925435"
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/i6474013109.webp?v=1798445428"
     },
     "one-piece-sobre-op16|Japonés": {
       "handle": "one-piece-sobre-op16",
-      "nombre": "One Piece | Sobre OP16 The Time of the Battle",
+      "nombre": "One Piece Sobre OP16 The Time of the Battle",
       "tipo": "Sobre",
       "idioma": "Japonés",
       "estado": "AGOTADO",
       "precio": "6.99",
       "url": "https://pokemillon.com/products/one-piece-sobre-op16",
-      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/one-piece-card-game-booster-pack-the-moment-of-decisive-battle-o-922951.4.webp?v=1779925435"
+      "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/i6474013109.webp?v=1798445428"
     },
     "one-piece-double-pack-set-vol-5-ingles-2023|Inglés": {
       "handle": "one-piece-double-pack-set-vol-5-ingles-2023",
@@ -877,7 +877,7 @@
       "nombre": "One Piece Sobres Romance Dawn OP-01",
       "tipo": "Sobre",
       "idioma": "Japonés",
-      "estado": "AGOTADO",
+      "estado": "DISPONIBLE",
       "precio": "9.90",
       "url": "https://pokemillon.com/products/one-piece-sobre-op-01",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-11-04190007.png?v=1796247575"
