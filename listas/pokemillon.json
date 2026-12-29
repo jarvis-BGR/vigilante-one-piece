@@ -1,6 +1,6 @@
 {
   "tienda": "Pokemillón",
-  "actualizado": "2026-12-28 21:59 UTC",
+  "actualizado": "2026-12-29 05:58 UTC",
   "items": {
     "one-piece-prb-02-box|Inglés": {
       "handle": "one-piece-prb-02-box",
@@ -17,7 +17,7 @@
       "nombre": "One Piece Caja Sobres PRB02 The Best vol2 Premium Collection",
       "tipo": "Caja",
       "idioma": "Japonés",
-      "estado": "DISPONIBLE",
+      "estado": "AGOTADO",
       "precio": "84.90",
       "url": "https://pokemillon.com/products/one-piece-prb-02-box",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Prb-02_Mejor_Carta_Pokemillon.png?v=1767916327"
@@ -297,7 +297,7 @@
       "nombre": "One Piece Caja 24 Sobres OP18 The Dominance of God",
       "tipo": "Caja",
       "idioma": "Inglés",
-      "estado": "DISPONIBLE",
+      "estado": "AGOTADO",
       "precio": "159.90",
       "url": "https://pokemillon.com/products/one-piece-op18",
       "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/img_52646_371a223d17f912829f8d08abc637b3a1_1.png?v=1796774866"
